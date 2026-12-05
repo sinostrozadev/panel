@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "trabajo": {
+    "disponible": false,
+    "actualizado": "2026-11-17T13:05:00-03:00",
+    "items": []
+  },
+  "generadoEn": "2026-12-05T09:30:10.174Z",
+  "zona": "America/Santiago",
+  "semana": {
+    "hasta": "2026-12-06",
+    "siguiente": {
+      "desde": "2026-12-07",
+      "hasta": "2026-12-13"
+    }
+  },
+  "canales": [
+    {
+      "slug": "bolita-lab",
+      "nombre": "Bolita Lab",
+      "color": "#3987e5"
+    },
+    {
+      "slug": "linea-punteada",
+      "nombre": "Línea Punteada",
+      "color": "#d95926"
+    },
+    {
+      "slug": "entender-chile",
+      "nombre": "Entender Chile",
+      "color": "#199e70"
+    },
+    {
+      "slug": "numeros-rojos",
+      "nombre": "En Números Rojos",
+      "color": "#c98500"
+    }
+  ],
+  "tareas": [
+    {
+      "id": "programados",
+      "nombre": "Programados hasta el domingo",
+      "ayuda": "Ranuras de Shorts del calendario, desde ahora hasta el domingo 23:59, que ya tienen video programado en YouTube. Verde solo si están todas. Los canales con ranuras de largo y sin Shorts (`shortsActivos: false`) o con ranuras descartadas en el plan no cuentan esas ranuras. Entender Chile (flujo semanal, sin calendario): piezas de contenido/semana/*/ con fecha hasta el domingo (Short 12:00, largo mié 19:00) que tienen marca \"programado\" con fecha futura en hechos/*.txt.",
+      "celdas": {
+        "bolita-lab": {
+          "estado": "ok",
+          "texto": "2/2",
+          "detalle": "todas programadas"
+        },
+        "linea-punteada": {
+          "estado": "ok",
+          "texto": "4/4",
+          "detalle": "todas programadas"
+        },
+        "entender-chile": {
+          "estado": "na",
+          "texto": "–",
+          "detalle": "sin piezas de la semana en contenido/semana/ hasta el domingo"
+        },
+        "numeros-rojos": {
+          "estado": "ok",
+          "texto": "2/2",
+          "detalle": "todas programadas"
+        }
+      }
+    },
+    {
+      "id": "largos",
+      "nombre": "Largos de la semana",
+      "ayuda": "Ranuras de videos largos hasta el domingo con video programado.",
+      "celdas": {
+        "bolita-lab": {
+          "estado": "bad",
+          "texto": "0/1",
+          "detalle": "faltan 1; primero: sáb 05-12 19:00"
+        },
+        "linea-punteada": {
+          "estado": "ok",
+          "texto": "1/1",
+          "detalle": "todos programados"
+        },
+        "entender-chile": {
+          "estado": "sd",
+          "texto": "sin dato"
+        },
+        "numeros-rojos": {
+          "estado": "na",
+          "texto": "–",
+          "detalle": "sin ranura de largo hasta el domingo"
+        }
+      }
+    },
+    {
+      "id": "guiones",
+      "nombre": "Guiones de la próxima semana",
+      "ayuda": "Ranuras de lunes a domingo de la semana siguiente que ya tienen guion (asignado en el plan, programado o disponible en el stock de guiones).",
+      "celdas": {
+        "bolita-lab": {
+          "estado": "ok",
+          "texto": "10/10",
+          "detalle": "0 asignados + 10 del stock (22 guiones sin asignar)"
+        },
+        "linea-punteada": {
+          "estado": "warn",
+          "texto": "14/15",
+          "detalle": "0 asignados + 14 del stock (14 guiones sin asignar)"
+        },
+        "entender-chile": {
+          "estado": "sd",
+          "texto": "sin dato"
+        },
+        "numeros-rojos": {
+          "estado": "bad",
+          "texto": "1/9",
+          "detalle": "0 asignados + 1 del stock (1 guiones sin asignar)"
+        }
+      }
+    },
+    {
+      "id": "aprobados",
+      "nombre": "Guiones aprobados",
+      "ayuda": "Pendiente de activar: aún no existe un registro de aprobación de guiones.",
+      "celdas": {
+        "bolita-lab": {
+          "estado": "na",
+          "texto": "pendiente",
+          "detalle": "pendiente de activar"
+        },
+        "linea-punteada": {
+          "estado": "na",
+          "texto": "pendiente",
+          "detalle": "pendiente de activar"
+        },
+        "entender-chile": {
+          "estado": "na",
+          "texto": "pendiente",
+          "detalle": "pendiente de activar"
+        },
+        "numeros-rojos": {
+          "estado": "na",
+          "texto": "pendiente",
+          "detalle": "pendiente de activar"
+        }
+      }
+    },
+    {
+      "id": "metricas",
+      "nombre": "Métricas de hoy",
+      "ayuda": "Existe salida/metricas/<hoy>/metricas.json (las capturas corren a las 08:15) o, en Entender Chile, bitacora/metricas/<hoy>.json.",
+      "celdas": {
+        "bolita-lab": {
+          "estado": "warn",
+          "texto": "aún no",
+          "detalle": "última: 01-12"
+        },
+        "linea-punteada": {
+          "estado": "warn",
+          "texto": "aún no",
+          "detalle": "última: 01-12"
+        },
+        "entender-chile": {
+          "estado": "warn",
+          "texto": "aún no",
+          "detalle": "última: 25-11"
+        },
+        "numeros-rojos": {
+          "estado": "warn",
+          "texto": "aún no",
+          "detalle": "última: 30-11"
+        }
+      }
+    },
+    {
+      "id": "caratulas",
+      "nombre": "Carátulas de largos",
+      "ayuda": "Largos programados que ya tienen miniatura asignada.",
+      "celdas": {
+        "bolita-lab": {
+          "estado": "na",
+          "texto": "–",
+          "detalle": "sin largos programados"
+        },
+        "linea-punteada": {
+          "estado": "ok",
+          "texto": "1/1",
+          "detalle": "todos con carátula"
+        },
+        "entender-chile": {
+          "estado": "sd",
+          "texto": "sin dato"
+        },
+        "numeros-rojos": {
+          "estado": "ok",
+          "texto": "1/1",
+          "detalle": "todos con carátula"
+        }
+      }
+    },
+    {
+      "id": "colchon",
+      "nombre": "Colchón",
+      "ayuda": "Tiempo hasta la primera ranura sin video programado. Verde desde 4 días, ámbar 2 a 4, rojo menos de 2. Entender Chile: horas desde la última corrida exitosa de la cadena (verde hasta 26 h, ámbar hasta 50 h).",
+      "celdas": {
+        "bolita-lab": {
+          "estado": "bad",
+          "texto": "12 h",
+          "detalle": "primera ranura vacía: sáb 05-12 19:00"
+        },
+        "linea-punteada": {
+          "estado": "warn",
+          "texto": "2 d",
+          "detalle": "primera ranura vacía: lun 07-12 12:00"
+        },
+        "entender-chile": {
+          "estado": "sd",
+          "texto": "sin dato"
+        },
+        "numeros-rojos": {
+          "estado": "warn",
+          "texto": "2 d",
+          "detalle": "primera ranura vacía: lun 07-12 13:00"
+        }
+      }
+    }
+  ],
+  "permisos": {
+    "filas": [
+      {
+        "slug": "bolita-lab",
+        "items": {
+          "token": {
+            "estado": "bad",
+            "texto": "venció 02-12 22:27",
+            "detalle": "hay que reautorizar",
+            "venceMs": 1796261226510
+          },
+          "scopes": {
+            "estado": "ok",
+            "texto": "subir · comentarios · analytics",
+            "faltan": []
+          },
+          "telefono": {
+            "estado": "ok",
+            "texto": "verificado 08-11",
+            "detalle": "miniaturas personalizadas habilitadas"
+          },
+          "auditoria": {
+            "estado": "bad",
+            "texto": "en revisión desde 05-11",
+            "detalle": "no existe bolita-lab/secrets/api-auditada"
+          },
+          "repo": {
+            "estado": "ok",
+            "texto": "público",
+            "detalle": "sinostrozadev/bolita-lab"
+          },
+          "nube": {
+            "estado": "ok",
+            "texto": "disponible",
+            "detalle": "producir.yml"
+          },
+          "ultima": {
+            "estado": "bad",
+            "texto": "métricas 01-12",
+            "detalle": "cron.log 05-12 03:30 · último log 05-12 03:30"
+          }
+        }
+      },
+      {
+        "slug": "linea-punteada",
+        "items": {
+          "token": {
+            "estado": "bad",
+            "texto": "venció 02-12 22:30",
+            "detalle": "hay que reautorizar",
+            "venceMs": 1796261428559
+          },
+          "scopes": {
+            "estado": "ok",
+            "texto": "subir · comentarios · analytics",
+            "faltan": []
+          },
+          "telefono": {
+            "estado": "ok",
+            "texto": "verificado 08-11",
+            "detalle": "miniaturas personalizadas habilitadas"
+          },
+          "auditoria": {
+            "estado": "bad",
+            "texto": "en revisión desde 05-11",
+            "detalle": "no existe bolita-lab/secrets/api-auditada"
+          },
+          "repo": {
+            "estado": "ok",
+            "texto": "público",
+            "detalle": "sinostrozadev/linea-punteada"
+          },
+          "nube": {
+            "estado": "ok",
+            "texto": "disponible",
+            "detalle": "producir.yml"
+          },
+          "ultima": {
+            "estado": "bad",
+            "texto": "métricas 01-12",
+            "detalle": "cron.log 05-12 04:45 · último log 05-12 04:45"
+          }
+        }
+      },
+      {
+        "slug": "entender-chile",
+        "items": {
+          "token": {
+            "estado": "sd",
+            "texto": "sin dato",
+            "detalle": "no hay archivo local de token"
+          },
+          "scopes": {
+            "estado": "sd",
+            "texto": "sin dato",
+            "faltan": []
+          },
+          "telefono": {
+            "estado": "sd",
+            "texto": "desconocido",
+            "detalle": "desconocido"
+          },
+          "auditoria": {
+            "estado": "bad",
+            "texto": "en revisión desde 05-11",
+            "detalle": "no existe bolita-lab/secrets/api-auditada"
+          },
+          "repo": {
+            "estado": "ok",
+            "texto": "público",
+            "detalle": "sinostrozadev/entender-chile"
+          },
+          "nube": {
+            "estado": "ok",
+            "texto": "disponible",
+            "detalle": "producir.yml"
+          },
+          "ultima": {
+            "estado": "bad",
+            "texto": "métricas 25-11",
+            "detalle": "sin logs"
+          }
+        }
+      },
+      {
+        "slug": "numeros-rojos",
+        "items": {
+          "token": {
+            "estado": "bad",
+            "texto": "venció 02-12 22:32",
+            "detalle": "hay que reautorizar",
+            "venceMs": 1796261532441
+          },
+          "scopes": {
+            "estado": "ok",
+            "texto": "subir · comentarios · analytics",
+            "faltan": []
+          },
+          "telefono": {
+            "estado": "ok",
+            "texto": "verificado 08-11",
+            "detalle": "número de un familiar; miniaturas habilitadas"
+          },
+          "auditoria": {
+            "estado": "bad",
+            "texto": "en revisión desde 05-11",
+            "detalle": "no existe bolita-lab/secrets/api-auditada"
+          },
+          "repo": {
+            "estado": "ok",
+            "texto": "público",
+            "detalle": "sinostrozadev/numeros-rojos"
+          },
+          "nube": {
+            "estado": "ok",
+            "texto": "disponible",
+            "detalle": "producir.yml"
+          },
+          "ultima": {
+            "estado": "bad",
+            "texto": "métricas 30-11",
+            "detalle": "último log 27-11 02:10"
+          }
+        }
+      }
+    ],
+    "globales": {
+      "ytApiKey": {
+        "estado": "ok",
+        "texto": "cargada",
+        "detalle": "última corrida de la nube: success (05-12)"
+      }
+    }
+  },
+  "notificaciones": [
+    {
+      "severidad": "critica",
+      "canal": "Bolita Lab",
+      "slug": "bolita-lab",
+      "texto": "el token de YouTube venció el 02-12 22:27",
+      "limite": "2026-12-03T01:27:06.510Z",
+      "limiteTxt": "02-12 22:27",
+      "tipo": "token",
+      "id": "token-bolita-lab"
+    },
+    {
+      "severidad": "critica",
+      "canal": "Línea Punteada",
+      "slug": "linea-punteada",
+      "texto": "el token de YouTube venció el 02-12 22:30",
+      "limite": "2026-12-03T01:30:28.559Z",
+      "limiteTxt": "02-12 22:30",
+      "tipo": "token",
+      "id": "token-linea-punteada"
+    },
+    {
+      "severidad": "critica",
+      "canal": "En Números Rojos",
+      "slug": "numeros-rojos",
+      "texto": "el token de YouTube venció el 02-12 22:32",
+      "limite": "2026-12-03T01:32:12.441Z",
+      "limiteTxt": "02-12 22:32",
+      "tipo": "token",
+      "id": "token-numeros-rojos"
+    },
+    {
+      "severidad": "critica",
+      "canal": "Bolita Lab",
+      "slug": "bolita-lab",
+      "texto": "colchón de menos de 1 día: primera ranura vacía sáb 05-12 19:00",
+      "limite": "2026-12-05T22:00:00.000Z",
+      "limiteTxt": "05-12 19:00",
+      "tipo": "colchon",
+      "id": "colchon-bolita-lab"
+    },
+    {
+      "severidad": "critica",
+      "canal": "Bolita Lab",
+      "slug": "bolita-lab",
+      "texto": "semana sin cubrir: faltan 1 de 3 ranuras hasta el domingo 06-12",
+      "limite": "2026-12-07T02:59:59.000Z",
+      "limiteTxt": "06-12 23:59",
+      "tipo": "semana",
+      "id": "semana-bolita-lab"
+    },
+    {
+      "severidad": "info",
+      "canal": "Todos los canales",
+      "slug": null,
+      "tipo": "auditoria",
+      "texto": "auditoría de la API de YouTube pendiente (en revisión desde 05-11; los tokens caducan cada 7 días)",
+      "limite": null,
+      "limiteTxt": null,
+      "id": "auditoria-global"
+    }
+  ],
+  "supuestos": {
+    "general": "Ver comentario de cabecera de scripts/tablero.mjs: ranura = día+hora del calendario del canal; programada = entrada de bandeja subida con publicarEn a ≤30 min o plan marcado programado/publicado; semana = hasta el domingo 23:59 Chile.",
+    "porCanal": {
+      "entender-chile": "Flujo semanal: piezas = contenido/semana/*/<fecha>-short|largo-*.json hasta el domingo (Short 12:00, largo 19:00); programada = marca \"programado <fecha futura>\" en hechos/<pieza>.txt. Largos, guiones, carátulas y colchón siguen sin dato."
+    }
+  }
+}
