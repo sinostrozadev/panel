@@ -1,0 +1,209 @@
+{
+ "generadoEn": "2026-12-06T14:30:29.727Z",
+ "zona": "America/Santiago",
+ "totales": {
+  "subs": 288,
+  "vistas": 195210,
+  "videos": 424,
+  "horas": 1229.6000000000001,
+  "likes": 3192,
+  "comentarios": 242,
+  "canales": 4
+ },
+ "canales": [
+  {
+   "slug": "bolita-lab",
+   "nombre": "Bolita Lab",
+   "handle": "@bolitalab",
+   "url": "https://www.youtube.com/@bolitalab",
+   "color": "#3987e5",
+   "nicho": "Simulaciones físicas satisfying con música",
+   "avatar": "avatares/bolita-lab.jpg",
+   "fechaDatos": "2026-12-06",
+   "medidoEn": "2026-12-06T13:30:01.969Z",
+   "subs": 76,
+   "vistas": 60629,
+   "videos": 71,
+   "horas": 158.2,
+   "vistas28d": 49067,
+   "vistas48h": 0,
+   "varSubs": {
+    "ayer": {
+     "delta": 2,
+     "dias": 1,
+     "desde": "2026-12-05"
+    },
+    "sem": {
+     "delta": 11,
+     "dias": 7,
+     "desde": "2026-11-29"
+    }
+   },
+   "varVistas": {
+    "ayer": {
+     "delta": 3732,
+     "dias": 1,
+     "desde": "2026-12-05"
+    },
+    "sem": {
+     "delta": 11618,
+     "dias": 7,
+     "desde": "2026-11-29"
+    }
+   },
+   "horasFecha": "2026-12-06",
+   "likes": 701,
+   "comentarios": 103,
+   "horasValidas": 20.03,
+   "horasValidasFuente": "analytics",
+   "horasValidasFecha": "2026-12-06"
+  },
+  {
+   "slug": "linea-punteada",
+   "nombre": "Línea Punteada",
+   "handle": "@lineapunteada",
+   "url": "https://www.youtube.com/@lineapunteada",
+   "color": "#d95926",
+   "nicho": "Geografía narrada en español",
+   "avatar": "avatares/linea-punteada.jpg",
+   "fechaDatos": "2026-12-06",
+   "medidoEn": "2026-12-06T14:30:01.868Z",
+   "subs": 136,
+   "vistas": 94352,
+   "videos": 65,
+   "horas": 1017.7,
+   "vistas28d": 80474,
+   "vistas48h": 0,
+   "varSubs": {
+    "ayer": {
+     "delta": 3,
+     "dias": 1,
+     "desde": "2026-12-05"
+    },
+    "sem": {
+     "delta": 17,
+     "dias": 7,
+     "desde": "2026-11-29"
+    }
+   },
+   "varVistas": {
+    "ayer": {
+     "delta": 3402,
+     "dias": 1,
+     "desde": "2026-12-05"
+    },
+    "sem": {
+     "delta": 25562,
+     "dias": 7,
+     "desde": "2026-11-29"
+    }
+   },
+   "horasFecha": "2026-12-06",
+   "likes": 1818,
+   "comentarios": 86,
+   "horasValidas": 3.88,
+   "horasValidasFuente": "analytics",
+   "horasValidasFecha": "2026-12-06"
+  },
+  {
+   "slug": "entender-chile",
+   "nombre": "Entender Chile",
+   "handle": "@entenderchile",
+   "url": "https://www.youtube.com/@entenderchile",
+   "color": "#199e70",
+   "nicho": "Noticias de Chile explicadas",
+   "avatar": "avatares/entender-chile.jpg",
+   "fechaDatos": "2026-11-12",
+   "medidoEn": "2026-12-06T05:30:01.501Z",
+   "subs": 64,
+   "vistas": 30693,
+   "videos": 251,
+   "horas": null,
+   "vistas28d": 7200,
+   "vistas48h": 1209,
+   "varSubs": {
+    "ayer": {
+     "delta": 0,
+     "dias": 1,
+     "desde": "2026-12-05"
+    },
+    "sem": {
+     "delta": 2,
+     "dias": 7,
+     "desde": "2026-11-29"
+    }
+   },
+   "varVistas": {
+    "ayer": {
+     "delta": 1173,
+     "dias": 1,
+     "desde": "2026-12-05"
+    },
+    "sem": {
+     "delta": 2271,
+     "dias": 7,
+     "desde": "2026-11-29"
+    }
+   },
+   "likes": 564,
+   "comentarios": 33,
+   "horasValidas": 171.88,
+   "horasValidasFuente": "estimado",
+   "horasValidasFecha": "2026-12-06"
+  },
+  {
+   "slug": "numeros-rojos",
+   "nombre": "En Números Rojos",
+   "handle": "@enumerosrojos",
+   "url": "https://www.youtube.com/@enumerosrojos",
+   "color": "#c98500",
+   "nicho": "Economía explicada con datos",
+   "avatar": "avatares/numeros-rojos.jpg",
+   "fechaDatos": "2026-11-30",
+   "medidoEn": "2026-12-06T05:30:01.501Z",
+   "subs": 12,
+   "vistas": 9536,
+   "videos": 37,
+   "horas": 53.7,
+   "vistas28d": 7900,
+   "vistas48h": 1784,
+   "varSubs": {
+    "ayer": {
+     "delta": 1,
+     "dias": 1,
+     "desde": "2026-12-04"
+    },
+    "sem": {
+     "delta": 5,
+     "dias": 7,
+     "desde": "2026-11-29"
+    }
+   },
+   "varVistas": {
+    "ayer": {
+     "delta": 659,
+     "dias": 1,
+     "desde": "2026-12-04"
+    },
+    "sem": {
+     "delta": 3891,
+     "dias": 7,
+     "desde": "2026-11-29"
+    }
+   },
+   "horasFecha": "2026-12-01",
+   "likes": 109,
+   "comentarios": 20,
+   "horasValidas": 32.2,
+   "horasValidasFuente": "analytics",
+   "horasValidasFecha": "2026-12-06"
+  }
+ ],
+ "actualizacion": {
+  "medidoEn": "2026-12-06T14:30:01.868Z",
+  "proxima": "2026-12-06T16:00:00.000Z",
+  "intervaloMin": 60,
+  "ultimaFila": "2026-12-06T14:30:01.868Z",
+  "error": null
+ }
+}
