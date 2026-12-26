@@ -1,0 +1,34 @@
+{
+ "slug": "numeros-rojos",
+ "medidoEn": "2026-12-26T10:00:01.793Z",
+ "subsMedido": true,
+ "items": [
+  {
+   "id": "HsLFgqCSMVY",
+   "titulo": "Paraguay cobra 10 % a las empresas. Perú, casi el triple",
+   "publicadoEn": "2026-12-25T16:00:10Z",
+   "vistas": 271,
+   "likes": 6,
+   "comentarios": 2,
+   "subsGanados": 0
+  },
+  {
+   "id": "RB32M2r7yzs",
+   "titulo": "México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?",
+   "publicadoEn": "2026-12-24T22:00:16Z",
+   "vistas": 53,
+   "likes": 0,
+   "comentarios": 1,
+   "subsGanados": 0
+  },
+  {
+   "id": "DmrGCoZK9M4",
+   "titulo": "México duplicó su sueldo mínimo. ¿Y Perú?",
+   "publicadoEn": "2026-12-24T16:00:25Z",
+   "vistas": 841,
+   "likes": 8,
+   "comentarios": 4,
+   "subsGanados": 0
+  }
+ ]
+}
