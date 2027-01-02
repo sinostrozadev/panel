@@ -1,0 +1,6502 @@
+{
+ "hash": "c44b1c377461c6250b5955406e6b2bfa66802ecc",
+ "generadoEn": "2027-01-02T16:00:09.150Z",
+ "formula": "promedio simple de los porcentajes de cada criterio con dato (data/criterios.json), cada uno con tope 100 %",
+ "criterios": [
+  {
+   "id": "subs",
+   "nombre": "Suscriptores",
+   "calculo": "valor",
+   "campo": "subs",
+   "meta": 1000,
+   "peso": 1,
+   "unidad": "subs",
+   "grupo": "monetizacion"
+  },
+  {
+   "id": "shorts90d",
+   "nombre": "Vistas de Shorts, 90 días",
+   "calculo": "valor",
+   "campo": "vistas90d",
+   "meta": 10000000,
+   "peso": 1,
+   "unidad": "vistas",
+   "grupo": "monetizacion"
+  },
+  {
+   "id": "horas",
+   "nombre": "Horas válidas para monetizar (largos, 12 meses)",
+   "calculo": "valor",
+   "campo": "horasValidas",
+   "meta": 4000,
+   "peso": 1,
+   "unidad": "h",
+   "grupo": "monetizacion"
+  },
+  {
+   "id": "subs_sem",
+   "nombre": "Crecimiento semanal de suscriptores",
+   "calculo": "crecimiento_semanal",
+   "campo": "subs",
+   "meta": 50,
+   "peso": 1,
+   "unidad": "subs/sem",
+   "grupo": "ritmo"
+  },
+  {
+   "id": "vistas_sem",
+   "nombre": "Crecimiento semanal de vistas",
+   "calculo": "crecimiento_semanal",
+   "campo": "vistas",
+   "meta": 50000,
+   "peso": 1,
+   "unidad": "vistas/sem",
+   "grupo": "ritmo"
+  },
+  {
+   "id": "constancia",
+   "nombre": "Constancia (videos en 7 días)",
+   "calculo": "publicados_7d",
+   "meta": 7,
+   "metaPorCanal": {
+    "bolita-lab": 21,
+    "linea-punteada": 14,
+    "numeros-rojos": 10,
+    "entender-chile": 7
+   },
+   "peso": 1,
+   "unidad": "videos",
+   "grupo": "ritmo"
+  }
+ ],
+ "tabla": [
+  {
+   "slug": "numeros-rojos",
+   "subs": 140,
+   "puntaje": 38.37,
+   "n": 3,
+   "total": 3,
+   "ritmo": {
+    "puntaje": 28.85,
+    "n": 3,
+    "total": 3
+   },
+   "criterios": [
+    {
+     "id": "subs",
+     "grupo": "monetizacion",
+     "nombre": "Suscriptores",
+     "unidad": "subs",
+     "peso": 1,
+     "meta": 1000,
+     "valor": 140,
+     "pct": 14,
+     "estimado": false,
+     "nota": null
+    },
+    {
+     "id": "shorts90d",
+     "grupo": "monetizacion",
+     "nombre": "Vistas de Shorts, 90 días",
+     "unidad": "vistas",
+     "peso": 1,
+     "meta": 10000000,
+     "valor": 111704,
+     "pct": 1.12,
+     "estimado": true,
+     "nota": "estimado: vistas totales (canal < 90 días)"
+    },
+    {
+     "id": "horas",
+     "grupo": "monetizacion",
+     "nombre": "Horas válidas para monetizar (largos, 12 meses)",
+     "unidad": "h",
+     "peso": 1,
+     "meta": 4000,
+     "valor": 4198.55,
+     "pct": 100,
+     "estimado": false,
+     "nota": null
+    },
+    {
+     "id": "subs_sem",
+     "grupo": "ritmo",
+     "nombre": "Crecimiento semanal de suscriptores",
+     "unidad": "subs/sem",
+     "peso": 1,
+     "meta": 50,
+     "valor": 5,
+     "pct": 10,
+     "estimado": false,
+     "nota": "+5 en 7.4 d"
+    },
+    {
+     "id": "vistas_sem",
+     "grupo": "ritmo",
+     "nombre": "Crecimiento semanal de vistas",
+     "unidad": "vistas/sem",
+     "peso": 1,
+     "meta": 50000,
+     "valor": 3274,
+     "pct": 6.55,
+     "estimado": false,
+     "nota": "+3274 en 7.4 d"
+    },
+    {
+     "id": "constancia",
+     "grupo": "ritmo",
+     "nombre": "Constancia (videos en 7 días)",
+     "unidad": "videos",
+     "peso": 1,
+     "meta": 10,
+     "valor": 7,
+     "pct": 70,
+     "estimado": true,
+     "nota": "por contador de videos (+7 en 7.4 d)"
+    }
+   ],
+   "posicion": 1,
+   "nombre": "En Números Rojos",
+   "handle": "@enumerosrojos",
+   "color": "#c98500",
+   "avatar": "avatares/numeros-rojos.jpg",
+   "cambio24h": {
+    "estado": "igual",
+    "puestos": 0,
+    "posicion": 1,
+    "puntos": 0.06,
+    "desde": 1798857002060
+   },
+   "cambio7d": {
+    "estado": "igual",
+    "puestos": 0,
+    "posicion": 1,
+    "puntos": 0.18,
+    "desde": 1798268401138
+   }
+  },
+  {
+   "slug": "linea-punteada",
+   "subs": 308,
+   "puntaje": 11.15,
+   "n": 3,
+   "total": 3,
+   "ritmo": {
+    "puntaje": 79.79,
+    "n": 3,
+    "total": 3
+   },
+   "criterios": [
+    {
+     "id": "subs",
+     "grupo": "monetizacion",
+     "nombre": "Suscriptores",
+     "unidad": "subs",
+     "peso": 1,
+     "meta": 1000,
+     "valor": 308,
+     "pct": 30.8,
+     "estimado": false,
+     "nota": null
+    },
+    {
+     "id": "shorts90d",
+     "grupo": "monetizacion",
+     "nombre": "Vistas de Shorts, 90 días",
+     "unidad": "vistas",
+     "peso": 1,
+     "meta": 10000000,
+     "valor": 250982,
+     "pct": 2.51,
+     "estimado": true,
+     "nota": "estimado: vistas totales (canal < 90 días)"
+    },
+    {
+     "id": "horas",
+     "grupo": "monetizacion",
+     "nombre": "Horas válidas para monetizar (largos, 12 meses)",
+     "unidad": "h",
+     "peso": 1,
+     "meta": 4000,
+     "valor": 5.07,
+     "pct": 0.13,
+     "estimado": false,
+     "nota": null
+    },
+    {
+     "id": "subs_sem",
+     "grupo": "ritmo",
+     "nombre": "Crecimiento semanal de suscriptores",
+     "unidad": "subs/sem",
+     "peso": 1,
+     "meta": 50,
+     "valor": 40,
+     "pct": 80,
+     "estimado": false,
+     "nota": "+40 en 7.4 d"
+    },
+    {
+     "id": "vistas_sem",
+     "grupo": "ritmo",
+     "nombre": "Crecimiento semanal de vistas",
+     "unidad": "vistas/sem",
+     "peso": 1,
+     "meta": 50000,
+     "valor": 29680,
+     "pct": 59.36,
+     "estimado": false,
+     "nota": "+29680 en 7.4 d"
+    },
+    {
+     "id": "constancia",
+     "grupo": "ritmo",
+     "nombre": "Constancia (videos en 7 días)",
+     "unidad": "videos",
+     "peso": 1,
+     "meta": 14,
+     "valor": 16,
+     "pct": 100,
+     "estimado": true,
+     "nota": "por contador de videos (+16 en 7.4 d)"
+    }
+   ],
+   "posicion": 2,
+   "nombre": "Línea Punteada",
+   "handle": "@lineapunteada",
+   "color": "#d95926",
+   "avatar": "avatares/linea-punteada.jpg",
+   "cambio24h": {
+    "estado": "igual",
+    "puestos": 0,
+    "posicion": 2,
+    "puntos": 0.18,
+    "desde": 1798857002060
+   },
+   "cambio7d": {
+    "estado": "igual",
+    "puestos": 0,
+    "posicion": 2,
+    "puntos": 1.44,
+    "desde": 1798268401138
+   }
+  },
+  {
+   "slug": "entender-chile",
+   "subs": 66,
+   "puntaje": 5.61,
+   "n": 2,
+   "total": 3,
+   "ritmo": {
+    "puntaje": 0.04,
+    "n": 3,
+    "total": 3
+   },
+   "criterios": [
+    {
+     "id": "subs",
+     "grupo": "monetizacion",
+     "nombre": "Suscriptores",
+     "unidad": "subs",
+     "peso": 1,
+     "meta": 1000,
+     "valor": 66,
+     "pct": 6.6,
+     "estimado": false,
+     "nota": null
+    },
+    {
+     "id": "shorts90d",
+     "grupo": "monetizacion",
+     "nombre": "Vistas de Shorts, 90 días",
+     "unidad": "vistas",
+     "peso": 1,
+     "meta": 10000000,
+     "valor": null,
+     "pct": null,
+     "estimado": false,
+     "nota": null
+    },
+    {
+     "id": "horas",
+     "grupo": "monetizacion",
+     "nombre": "Horas válidas para monetizar (largos, 12 meses)",
+     "unidad": "h",
+     "peso": 1,
+     "meta": 4000,
+     "valor": 184.25,
+     "pct": 4.61,
+     "estimado": false,
+     "nota": null
+    },
+    {
+     "id": "subs_sem",
+     "grupo": "ritmo",
+     "nombre": "Crecimiento semanal de suscriptores",
+     "unidad": "subs/sem",
+     "peso": 1,
+     "meta": 50,
+     "valor": 0,
+     "pct": 0,
+     "estimado": false,
+     "nota": "+0 en 7.5 d"
+    },
+    {
+     "id": "vistas_sem",
+     "grupo": "ritmo",
+     "nombre": "Crecimiento semanal de vistas",
+     "unidad": "vistas/sem",
+     "peso": 1,
+     "meta": 50000,
+     "valor": 60,
+     "pct": 0.12,
+     "estimado": false,
+     "nota": "+60 en 7.5 d"
+    },
+    {
+     "id": "constancia",
+     "grupo": "ritmo",
+     "nombre": "Constancia (videos en 7 días)",
+     "unidad": "videos",
+     "peso": 1,
+     "meta": 7,
+     "valor": 0,
+     "pct": 0,
+     "estimado": true,
+     "nota": "por contador de videos (+0 en 7.5 d)"
+    }
+   ],
+   "posicion": 3,
+   "nombre": "Entender Chile",
+   "handle": "@entenderchile",
+   "color": "#199e70",
+   "avatar": "avatares/entender-chile.jpg",
+   "cambio24h": {
+    "estado": "igual",
+    "puestos": 0,
+    "posicion": 3,
+    "puntos": 0,
+    "desde": 1798857002060
+   },
+   "cambio7d": {
+    "estado": "igual",
+    "puestos": 0,
+    "posicion": 3,
+    "puntos": 0,
+    "desde": 1798268401138
+   }
+  },
+  {
+   "slug": "bolita-lab",
+   "subs": 102,
+   "puntaje": 4.31,
+   "n": 3,
+   "total": 3,
+   "ritmo": {
+    "puntaje": 29.98,
+    "n": 3,
+    "total": 3
+   },
+   "criterios": [
+    {
+     "id": "subs",
+     "grupo": "monetizacion",
+     "nombre": "Suscriptores",
+     "unidad": "subs",
+     "peso": 1,
+     "meta": 1000,
+     "valor": 102,
+     "pct": 10.2,
+     "estimado": false,
+     "nota": null
+    },
+    {
+     "id": "shorts90d",
+     "grupo": "monetizacion",
+     "nombre": "Vistas de Shorts, 90 días",
+     "unidad": "vistas",
+     "peso": 1,
+     "meta": 10000000,
+     "valor": 116686,
+     "pct": 1.17,
+     "estimado": true,
+     "nota": "estimado: vistas totales (canal < 90 días)"
+    },
+    {
+     "id": "horas",
+     "grupo": "monetizacion",
+     "nombre": "Horas válidas para monetizar (largos, 12 meses)",
+     "unidad": "h",
+     "peso": 1,
+     "meta": 4000,
+     "valor": 62.68,
+     "pct": 1.57,
+     "estimado": false,
+     "nota": null
+    },
+    {
+     "id": "subs_sem",
+     "grupo": "ritmo",
+     "nombre": "Crecimiento semanal de suscriptores",
+     "unidad": "subs/sem",
+     "peso": 1,
+     "meta": 50,
+     "valor": 7,
+     "pct": 14,
+     "estimado": false,
+     "nota": "+7 en 7.4 d"
+    },
+    {
+     "id": "vistas_sem",
+     "grupo": "ritmo",
+     "nombre": "Crecimiento semanal de vistas",
+     "unidad": "vistas/sem",
+     "peso": 1,
+     "meta": 50000,
+     "valor": 9407,
+     "pct": 18.81,
+     "estimado": false,
+     "nota": "+9407 en 7.4 d"
+    },
+    {
+     "id": "constancia",
+     "grupo": "ritmo",
+     "nombre": "Constancia (videos en 7 días)",
+     "unidad": "videos",
+     "peso": 1,
+     "meta": 21,
+     "valor": 12,
+     "pct": 57.14,
+     "estimado": true,
+     "nota": "por contador de videos (+12 en 7.4 d)"
+    }
+   ],
+   "posicion": 4,
+   "nombre": "Bolita Lab",
+   "handle": "@bolitalab",
+   "color": "#3987e5",
+   "avatar": "avatares/bolita-lab.jpg",
+   "cambio24h": {
+    "estado": "igual",
+    "puestos": 0,
+    "posicion": 4,
+    "puntos": 0,
+    "desde": 1798857002060
+   },
+   "cambio7d": {
+    "estado": "igual",
+    "puestos": 0,
+    "posicion": 4,
+    "puntos": 0.49,
+    "desde": 1798268401138
+   }
+  }
+ ],
+ "ganadorSemana": {
+  "slug": "linea-punteada",
+  "nombre": "Línea Punteada",
+  "ritmo": 79.79,
+  "n": 3
+ },
+ "historial": [
+  {
+   "ts": "2026-11-21T09:53:43.774Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 2.96,
+    "bolita-lab": 1.87,
+    "numeros-rojos": 0.3
+   },
+   "r": {
+    "entender-chile": 38.89,
+    "linea-punteada": 65.9,
+    "bolita-lab": 57.09,
+    "numeros-rojos": 37.09
+   }
+  },
+  {
+   "ts": "2026-11-21T17:32:10.250Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 2.97,
+    "bolita-lab": 1.91,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 38.17,
+    "linea-punteada": 61.69,
+    "bolita-lab": 56.41,
+    "numeros-rojos": 37.68
+   }
+  },
+  {
+   "ts": "2026-11-21T23:15:45.955Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 3.07,
+    "bolita-lab": 1.91,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 37.48,
+    "linea-punteada": 63.03,
+    "bolita-lab": 52.55,
+    "numeros-rojos": 37.68
+   }
+  },
+  {
+   "ts": "2026-11-22T03:15:39.560Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 3.07,
+    "bolita-lab": 1.91,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 36.81,
+    "linea-punteada": 60.36,
+    "bolita-lab": 51.89,
+    "numeros-rojos": 37.66
+   }
+  },
+  {
+   "ts": "2026-11-22T11:35:06.262Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 3.1,
+    "bolita-lab": 1.94,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 36.63,
+    "linea-punteada": 58.09,
+    "bolita-lab": 48.35,
+    "numeros-rojos": 37.55
+   }
+  },
+  {
+   "ts": "2026-11-22T19:39:54.403Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 3.17,
+    "bolita-lab": 2.01,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 35.92,
+    "linea-punteada": 61.56,
+    "bolita-lab": 49.97,
+    "numeros-rojos": 37.57
+   }
+  },
+  {
+   "ts": "2026-11-23T00:54:03.695Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 3.21,
+    "bolita-lab": 2.01,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 35.94,
+    "linea-punteada": 60.64,
+    "bolita-lab": 49.97,
+    "numeros-rojos": 37.57
+   }
+  },
+  {
+   "ts": "2026-11-23T09:05:04.666Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 3.21,
+    "bolita-lab": 2.01,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 31.18,
+    "linea-punteada": 60.65,
+    "bolita-lab": 50,
+    "numeros-rojos": 37.6
+   }
+  },
+  {
+   "ts": "2026-11-23T21:25:04.133Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 3.35,
+    "bolita-lab": 2.01,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 35.96,
+    "linea-punteada": 65.15,
+    "bolita-lab": 50,
+    "numeros-rojos": 34.27
+   }
+  },
+  {
+   "ts": "2026-11-24T06:02:14.129Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 3.41,
+    "bolita-lab": 2.12,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 35.97,
+    "linea-punteada": 66.48,
+    "bolita-lab": 52.84,
+    "numeros-rojos": 34.29
+   }
+  },
+  {
+   "ts": "2026-11-24T17:44:25.907Z",
+   "p": {
+    "entender-chile": 3.56,
+    "linea-punteada": 3.45,
+    "bolita-lab": 2.13,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "entender-chile": 33.83,
+    "linea-punteada": 60.84,
+    "bolita-lab": 45.42,
+    "numeros-rojos": 33.51
+   }
+  },
+  {
+   "ts": "2026-11-25T02:28:48.558Z",
+   "p": {
+    "linea-punteada": 3.6,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.13,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "linea-punteada": 64.34,
+    "entender-chile": 33.84,
+    "bolita-lab": 43.84,
+    "numeros-rojos": 33.42
+   }
+  },
+  {
+   "ts": "2026-11-25T12:55:06.811Z",
+   "p": {
+    "linea-punteada": 3.6,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.13,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "linea-punteada": 64.93,
+    "entender-chile": 33.96,
+    "bolita-lab": 44.58,
+    "numeros-rojos": 33.5
+   }
+  },
+  {
+   "ts": "2026-11-25T22:32:28.630Z",
+   "p": {
+    "linea-punteada": 3.71,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.13,
+    "numeros-rojos": 0.34
+   },
+   "r": {
+    "linea-punteada": 65.89,
+    "entender-chile": 33.95,
+    "bolita-lab": 40.61,
+    "numeros-rojos": 26.18
+   }
+  },
+  {
+   "ts": "2026-11-26T01:35:08.928Z",
+   "p": {
+    "linea-punteada": 5.66,
+    "entender-chile": 3.56,
+    "bolita-lab": 3.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 68.54,
+    "entender-chile": 33.95,
+    "bolita-lab": 39.72,
+    "numeros-rojos": 26.18
+   }
+  },
+  {
+   "ts": "2026-11-26T02:01:23.383Z",
+   "p": {
+    "linea-punteada": 3.78,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.15,
+    "numeros-rojos": 0.37
+   },
+   "r": {
+    "linea-punteada": 66.55,
+    "entender-chile": 33.95,
+    "bolita-lab": 39.02,
+    "numeros-rojos": 26.17
+   }
+  },
+  {
+   "ts": "2026-11-26T03:00:01.893Z",
+   "p": {
+    "linea-punteada": 3.78,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.15,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 65.22,
+    "entender-chile": 33.95,
+    "bolita-lab": 39.02,
+    "numeros-rojos": 25.36
+   }
+  },
+  {
+   "ts": "2026-11-26T14:36:18.695Z",
+   "p": {
+    "linea-punteada": 5.66,
+    "entender-chile": 3.56,
+    "bolita-lab": 3.19,
+    "numeros-rojos": 0.37
+   },
+   "r": {
+    "linea-punteada": 65.1,
+    "entender-chile": 33.78,
+    "bolita-lab": 38.09,
+    "numeros-rojos": 25.36
+   }
+  },
+  {
+   "ts": "2026-11-26T15:16:20.634Z",
+   "p": {
+    "linea-punteada": 3.79,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.15,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 64.21,
+    "entender-chile": 33.78,
+    "bolita-lab": 37.37,
+    "numeros-rojos": 25.36
+   }
+  },
+  {
+   "ts": "2026-11-26T16:30:01.749Z",
+   "p": {
+    "linea-punteada": 3.79,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.15,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 64.21,
+    "entender-chile": 33.78,
+    "bolita-lab": 35.78,
+    "numeros-rojos": 24.7
+   }
+  },
+  {
+   "ts": "2026-11-26T17:30:01.699Z",
+   "p": {
+    "linea-punteada": 3.82,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.15,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 65.76,
+    "entender-chile": 33.78,
+    "bolita-lab": 36.5,
+    "numeros-rojos": 24.7
+   }
+  },
+  {
+   "ts": "2026-11-26T18:30:01.953Z",
+   "p": {
+    "linea-punteada": 3.86,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.15,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 65.76,
+    "entender-chile": 33.83,
+    "bolita-lab": 36.5,
+    "numeros-rojos": 24.71
+   }
+  },
+  {
+   "ts": "2026-11-26T19:30:01.371Z",
+   "p": {
+    "linea-punteada": 3.86,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.15,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 65.76,
+    "entender-chile": 33.83,
+    "bolita-lab": 36.5,
+    "numeros-rojos": 24.71
+   }
+  },
+  {
+   "ts": "2026-11-26T20:30:01.291Z",
+   "p": {
+    "linea-punteada": 3.86,
+    "entender-chile": 3.56,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 65.76,
+    "entender-chile": 33.83,
+    "bolita-lab": 37.17,
+    "numeros-rojos": 24.71
+   }
+  },
+  {
+   "ts": "2026-11-26T21:30:01.455Z",
+   "p": {
+    "linea-punteada": 3.82,
+    "entender-chile": 3.59,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 65.09,
+    "entender-chile": 34.5,
+    "bolita-lab": 38.75,
+    "numeros-rojos": 24.71
+   }
+  },
+  {
+   "ts": "2026-11-26T22:30:01.267Z",
+   "p": {
+    "linea-punteada": 3.86,
+    "entender-chile": 3.59,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 65.76,
+    "entender-chile": 34.5,
+    "bolita-lab": 37.17,
+    "numeros-rojos": 28.04
+   }
+  },
+  {
+   "ts": "2026-11-26T23:53:46.538Z",
+   "p": {
+    "linea-punteada": 3.89,
+    "entender-chile": 3.59,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 66.43,
+    "entender-chile": 34.5,
+    "bolita-lab": 37.17,
+    "numeros-rojos": 28.04
+   }
+  },
+  {
+   "ts": "2026-11-27T00:30:01.272Z",
+   "p": {
+    "linea-punteada": 3.96,
+    "entender-chile": 3.59,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 67.76,
+    "entender-chile": 34.5,
+    "bolita-lab": 37.17,
+    "numeros-rojos": 28.04
+   }
+  },
+  {
+   "ts": "2026-11-27T01:30:01.309Z",
+   "p": {
+    "linea-punteada": 3.96,
+    "entender-chile": 3.59,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 67.76,
+    "entender-chile": 34.5,
+    "bolita-lab": 37.17,
+    "numeros-rojos": 28.04
+   }
+  },
+  {
+   "ts": "2026-11-27T02:30:01.393Z",
+   "p": {
+    "linea-punteada": 4,
+    "entender-chile": 3.59,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "linea-punteada": 69.35,
+    "entender-chile": 34.5,
+    "bolita-lab": 37.17,
+    "numeros-rojos": 28.04
+   }
+  },
+  {
+   "ts": "2026-11-27T03:30:01.876Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "entender-chile": 34.5,
+    "linea-punteada": 69.35,
+    "bolita-lab": 37.17,
+    "numeros-rojos": 28.04
+   }
+  },
+  {
+   "ts": "2026-11-27T04:46:44.887Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.37
+   },
+   "r": {
+    "entender-chile": 34.5,
+    "linea-punteada": 69.35,
+    "bolita-lab": 37.23,
+    "numeros-rojos": 28.34
+   }
+  },
+  {
+   "ts": "2026-11-27T05:30:01.195Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "entender-chile": 34.5,
+    "linea-punteada": 69.35,
+    "bolita-lab": 37.23,
+    "numeros-rojos": 28.34
+   }
+  },
+  {
+   "ts": "2026-11-27T06:30:01.396Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "entender-chile": 34.52,
+    "linea-punteada": 69.35,
+    "bolita-lab": 37.23,
+    "numeros-rojos": 28.34
+   }
+  },
+  {
+   "ts": "2026-11-27T13:00:01.527Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "entender-chile": 34.38,
+    "linea-punteada": 66.42,
+    "bolita-lab": 34.08,
+    "numeros-rojos": 28.08
+   }
+  },
+  {
+   "ts": "2026-11-27T14:00:01.936Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "entender-chile": 34.38,
+    "linea-punteada": 66.42,
+    "bolita-lab": 34.08,
+    "numeros-rojos": 28.08
+   }
+  },
+  {
+   "ts": "2026-11-27T17:00:01.904Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.03,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 67.93,
+    "bolita-lab": 34.41,
+    "numeros-rojos": 28.11
+   }
+  },
+  {
+   "ts": "2026-11-27T18:59:02.871Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.07,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 68.6,
+    "bolita-lab": 34.41,
+    "numeros-rojos": 28.11
+   }
+  },
+  {
+   "ts": "2026-11-27T19:00:01.481Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.07,
+    "bolita-lab": 2.19,
+    "numeros-rojos": 0.44
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 68.6,
+    "bolita-lab": 34.41,
+    "numeros-rojos": 28.11
+   }
+  },
+  {
+   "ts": "2026-11-27T20:00:01.086Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.07,
+    "bolita-lab": 2.21,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 68.6,
+    "bolita-lab": 34.41,
+    "numeros-rojos": 28.11
+   }
+  },
+  {
+   "ts": "2026-11-27T21:00:01.425Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.07,
+    "bolita-lab": 2.21,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 68.6,
+    "bolita-lab": 32.16,
+    "numeros-rojos": 28.11
+   }
+  },
+  {
+   "ts": "2026-11-27T22:00:01.439Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.07,
+    "bolita-lab": 2.27,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 68.6,
+    "bolita-lab": 35.08,
+    "numeros-rojos": 28.11
+   }
+  },
+  {
+   "ts": "2026-11-27T23:00:02.356Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.07,
+    "bolita-lab": 2.34,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 68.6,
+    "bolita-lab": 36.41,
+    "numeros-rojos": 24.77
+   }
+  },
+  {
+   "ts": "2026-11-28T00:00:01.624Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.1,
+    "bolita-lab": 2.34,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 69.27,
+    "bolita-lab": 36.41,
+    "numeros-rojos": 24.77
+   }
+  },
+  {
+   "ts": "2026-11-28T01:00:01.753Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.1,
+    "bolita-lab": 2.34,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 69.27,
+    "bolita-lab": 36.41,
+    "numeros-rojos": 24.77
+   }
+  },
+  {
+   "ts": "2026-11-28T02:00:03.620Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.07,
+    "bolita-lab": 2.34,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.39,
+    "linea-punteada": 68.6,
+    "bolita-lab": 36.41,
+    "numeros-rojos": 24.77
+   }
+  },
+  {
+   "ts": "2026-11-28T03:00:02.206Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.1,
+    "bolita-lab": 2.34,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.32,
+    "linea-punteada": 67.21,
+    "bolita-lab": 34.01,
+    "numeros-rojos": 24.77
+   }
+  },
+  {
+   "ts": "2026-11-28T05:00:01.371Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.1,
+    "bolita-lab": 2.34,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.36,
+    "linea-punteada": 67.21,
+    "bolita-lab": 34.01,
+    "numeros-rojos": 24.77
+   }
+  },
+  {
+   "ts": "2026-11-28T10:27:46.059Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.1,
+    "bolita-lab": 2.34,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.35,
+    "linea-punteada": 67.18,
+    "bolita-lab": 34.01,
+    "numeros-rojos": 25.58
+   }
+  },
+  {
+   "ts": "2026-11-28T18:57:25.924Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.18,
+    "bolita-lab": 2.34,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.35,
+    "linea-punteada": 69.24,
+    "bolita-lab": 29.69,
+    "numeros-rojos": 24.9
+   }
+  },
+  {
+   "ts": "2026-11-29T00:39:12.718Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.21,
+    "bolita-lab": 2.38,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.38,
+    "linea-punteada": 67.91,
+    "bolita-lab": 29.53,
+    "numeros-rojos": 24.96
+   }
+  },
+  {
+   "ts": "2026-11-29T08:47:04.490Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.22,
+    "bolita-lab": 2.38,
+    "numeros-rojos": 0.45
+   },
+   "r": {
+    "entender-chile": 34.47,
+    "linea-punteada": 68.83,
+    "bolita-lab": 29.63,
+    "numeros-rojos": 25.28
+   }
+  },
+  {
+   "ts": "2026-11-29T17:50:59.176Z",
+   "p": {
+    "entender-chile": 5.25,
+    "linea-punteada": 4.25,
+    "bolita-lab": 2.38,
+    "numeros-rojos": 0.49
+   },
+   "r": {
+    "entender-chile": 34.59,
+    "linea-punteada": 68.8,
+    "bolita-lab": 27.3,
+    "numeros-rojos": 25.94
+   }
+  },
+  {
+   "ts": "2026-11-30T00:15:06.906Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.25,
+    "bolita-lab": 2.38,
+    "numeros-rojos": 0.52
+   },
+   "r": {
+    "entender-chile": 35.25,
+    "linea-punteada": 66.51,
+    "bolita-lab": 25.65,
+    "numeros-rojos": 26.65
+   }
+  },
+  {
+   "ts": "2026-11-30T01:00:01.851Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.25,
+    "bolita-lab": 2.41,
+    "numeros-rojos": 0.55
+   },
+   "r": {
+    "entender-chile": 35.23,
+    "linea-punteada": 65.84,
+    "bolita-lab": 24.06,
+    "numeros-rojos": 26.58
+   }
+  },
+  {
+   "ts": "2026-11-30T02:00:01.889Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.25,
+    "bolita-lab": 2.41,
+    "numeros-rojos": 0.55
+   },
+   "r": {
+    "entender-chile": 35.23,
+    "linea-punteada": 65.84,
+    "bolita-lab": 24.06,
+    "numeros-rojos": 26.65
+   }
+  },
+  {
+   "ts": "2026-11-30T04:00:02.109Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.26,
+    "bolita-lab": 2.41,
+    "numeros-rojos": 0.55
+   },
+   "r": {
+    "entender-chile": 35.23,
+    "linea-punteada": 66.63,
+    "bolita-lab": 24.06,
+    "numeros-rojos": 26.65
+   }
+  },
+  {
+   "ts": "2026-11-30T05:00:02.379Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.26,
+    "bolita-lab": 2.41,
+    "numeros-rojos": 0.56
+   },
+   "r": {
+    "entender-chile": 35.23,
+    "linea-punteada": 66.63,
+    "bolita-lab": 24.13,
+    "numeros-rojos": 27.62
+   }
+  },
+  {
+   "ts": "2026-11-30T08:32:53.794Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.26,
+    "bolita-lab": 2.41,
+    "numeros-rojos": 0.56
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 66.63,
+    "bolita-lab": 24.13,
+    "numeros-rojos": 27.62
+   }
+  },
+  {
+   "ts": "2026-11-30T15:30:02.069Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.26,
+    "bolita-lab": 2.41,
+    "numeros-rojos": 0.59
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 66.62,
+    "bolita-lab": 24.1,
+    "numeros-rojos": 28.25
+   }
+  },
+  {
+   "ts": "2026-11-30T16:30:01.330Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.26,
+    "bolita-lab": 2.41,
+    "numeros-rojos": 0.59
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 66.62,
+    "bolita-lab": 24.1,
+    "numeros-rojos": 28.25
+   }
+  },
+  {
+   "ts": "2026-11-30T17:30:02.090Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.26,
+    "bolita-lab": 2.41,
+    "numeros-rojos": 0.59
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 66.62,
+    "bolita-lab": 24.1,
+    "numeros-rojos": 28.25
+   }
+  },
+  {
+   "ts": "2026-11-30T19:30:01.779Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.26,
+    "bolita-lab": 2.42,
+    "numeros-rojos": 0.59
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 67.5,
+    "bolita-lab": 25.01,
+    "numeros-rojos": 28.25
+   }
+  },
+  {
+   "ts": "2026-11-30T20:30:01.461Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.44,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 67.5,
+    "bolita-lab": 25.01,
+    "numeros-rojos": 28.4
+   }
+  },
+  {
+   "ts": "2026-11-30T21:30:01.418Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.47,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.41,
+    "linea-punteada": 63.01,
+    "bolita-lab": 27.26,
+    "numeros-rojos": 28.4
+   }
+  },
+  {
+   "ts": "2026-11-30T22:35:12.118Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.5,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.41,
+    "linea-punteada": 63.01,
+    "bolita-lab": 27.93,
+    "numeros-rojos": 25.07
+   }
+  },
+  {
+   "ts": "2026-11-30T23:30:01.442Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.5,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.41,
+    "linea-punteada": 63.01,
+    "bolita-lab": 27.93,
+    "numeros-rojos": 25.07
+   }
+  },
+  {
+   "ts": "2026-12-01T00:30:01.665Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.5,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.41,
+    "linea-punteada": 63.01,
+    "bolita-lab": 27.93,
+    "numeros-rojos": 25.07
+   }
+  },
+  {
+   "ts": "2026-12-01T01:30:02.385Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.5,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.41,
+    "linea-punteada": 63.01,
+    "bolita-lab": 27.93,
+    "numeros-rojos": 25.07
+   }
+  },
+  {
+   "ts": "2026-12-01T02:56:53.557Z",
+   "p": {
+    "linea-punteada": 6.37,
+    "entender-chile": 5.3,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.54
+   },
+   "r": {
+    "linea-punteada": 64.12,
+    "entender-chile": 35.41,
+    "bolita-lab": 28.6,
+    "numeros-rojos": 25.09
+   }
+  },
+  {
+   "ts": "2026-12-01T03:30:01.396Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.41,
+    "linea-punteada": 63.01,
+    "bolita-lab": 28.6,
+    "numeros-rojos": 25.07
+   }
+  },
+  {
+   "ts": "2026-12-01T05:30:01.672Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.41,
+    "linea-punteada": 63.88,
+    "bolita-lab": 28.6,
+    "numeros-rojos": 25.07
+   }
+  },
+  {
+   "ts": "2026-12-01T06:30:01.287Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 62.55,
+    "bolita-lab": 24.17,
+    "numeros-rojos": 25.09
+   }
+  },
+  {
+   "ts": "2026-12-01T07:30:02.062Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 62.55,
+    "bolita-lab": 24.23,
+    "numeros-rojos": 25.09
+   }
+  },
+  {
+   "ts": "2026-12-01T11:30:01.268Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 62.55,
+    "bolita-lab": 24.23,
+    "numeros-rojos": 25.09
+   }
+  },
+  {
+   "ts": "2026-12-01T15:30:02.022Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 62.55,
+    "bolita-lab": 24.23,
+    "numeros-rojos": 25.09
+   }
+  },
+  {
+   "ts": "2026-12-01T16:30:01.087Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 62.55,
+    "bolita-lab": 24.23,
+    "numeros-rojos": 25.09
+   }
+  },
+  {
+   "ts": "2026-12-01T17:30:01.510Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 62.55,
+    "bolita-lab": 24.23,
+    "numeros-rojos": 25.09
+   }
+  },
+  {
+   "ts": "2026-12-01T18:30:01.479Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 60.8,
+    "bolita-lab": 21.39,
+    "numeros-rojos": 24.9
+   }
+  },
+  {
+   "ts": "2026-12-01T19:30:01.274Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.54,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 60.8,
+    "bolita-lab": 22.21,
+    "numeros-rojos": 24.91
+   }
+  },
+  {
+   "ts": "2026-12-01T20:30:01.840Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.56,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 60.8,
+    "bolita-lab": 22.21,
+    "numeros-rojos": 24.91
+   }
+  },
+  {
+   "ts": "2026-12-01T21:30:02.031Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.27,
+    "bolita-lab": 2.56,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.43,
+    "linea-punteada": 60.8,
+    "bolita-lab": 23.8,
+    "numeros-rojos": 24.91
+   }
+  },
+  {
+   "ts": "2026-12-01T22:30:01.927Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.31,
+    "bolita-lab": 2.56,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.43,
+    "linea-punteada": 61.47,
+    "bolita-lab": 23.8,
+    "numeros-rojos": 24.91
+   }
+  },
+  {
+   "ts": "2026-12-02T02:30:02.105Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.31,
+    "bolita-lab": 2.56,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.42,
+    "linea-punteada": 56.64,
+    "bolita-lab": 22.21,
+    "numeros-rojos": 24.91
+   }
+  },
+  {
+   "ts": "2026-12-02T10:53:03.314Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.34,
+    "bolita-lab": 2.56,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.49,
+    "linea-punteada": 58.19,
+    "bolita-lab": 22.26,
+    "numeros-rojos": 24.92
+   }
+  },
+  {
+   "ts": "2026-12-02T16:00:01.812Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.34,
+    "bolita-lab": 2.56,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.38,
+    "linea-punteada": 57.37,
+    "bolita-lab": 22.19,
+    "numeros-rojos": 24.8
+   }
+  },
+  {
+   "ts": "2026-12-02T17:00:02.007Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.34,
+    "bolita-lab": 2.56,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.38,
+    "linea-punteada": 57.37,
+    "bolita-lab": 22.19,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-02T19:00:01.529Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.34,
+    "bolita-lab": 2.56,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.38,
+    "linea-punteada": 57.37,
+    "bolita-lab": 22.19,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-02T20:30:01.404Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.35,
+    "bolita-lab": 2.57,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.39,
+    "linea-punteada": 57.37,
+    "bolita-lab": 22.19,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-02T21:30:02.039Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.35,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.39,
+    "linea-punteada": 58.35,
+    "bolita-lab": 25.2,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-02T22:30:02.052Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.35,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.39,
+    "linea-punteada": 58.35,
+    "bolita-lab": 25.2,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-02T23:30:01.640Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.35,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.34,
+    "linea-punteada": 55.39,
+    "bolita-lab": 23.27,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-03T00:30:01.896Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.35,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.34,
+    "linea-punteada": 55.39,
+    "bolita-lab": 23.27,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-03T02:30:01.890Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.35,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.34,
+    "linea-punteada": 54.06,
+    "bolita-lab": 23.27,
+    "numeros-rojos": 28.14
+   }
+  },
+  {
+   "ts": "2026-12-03T03:30:01.567Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.35,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.34,
+    "linea-punteada": 54.06,
+    "bolita-lab": 23.27,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-03T04:30:01.779Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.35,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.34,
+    "linea-punteada": 54.06,
+    "bolita-lab": 23.27,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-03T05:30:01.950Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.35,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.34,
+    "linea-punteada": 54.06,
+    "bolita-lab": 23.27,
+    "numeros-rojos": 28.13
+   }
+  },
+  {
+   "ts": "2026-12-03T13:25:46.970Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.39,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.39,
+    "linea-punteada": 55.47,
+    "bolita-lab": 23.48,
+    "numeros-rojos": 28.2
+   }
+  },
+  {
+   "ts": "2026-12-03T14:30:02.034Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.39,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.39,
+    "linea-punteada": 54.92,
+    "bolita-lab": 23.43,
+    "numeros-rojos": 28.2
+   }
+  },
+  {
+   "ts": "2026-12-03T15:30:02.310Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.42,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.39,
+    "linea-punteada": 55.58,
+    "bolita-lab": 23.43,
+    "numeros-rojos": 28.2
+   }
+  },
+  {
+   "ts": "2026-12-03T16:30:01.254Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.46,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.39,
+    "linea-punteada": 56.25,
+    "bolita-lab": 23.43,
+    "numeros-rojos": 28.2
+   }
+  },
+  {
+   "ts": "2026-12-03T17:30:01.571Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.46,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.39,
+    "linea-punteada": 56.25,
+    "bolita-lab": 23.43,
+    "numeros-rojos": 28.2
+   }
+  },
+  {
+   "ts": "2026-12-03T18:30:01.303Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.5,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.39,
+    "linea-punteada": 56.78,
+    "bolita-lab": 22.71,
+    "numeros-rojos": 28.2
+   }
+  },
+  {
+   "ts": "2026-12-03T19:30:01.559Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.5,
+    "bolita-lab": 2.6,
+    "numeros-rojos": 0.6
+   },
+   "r": {
+    "entender-chile": 35.34,
+    "linea-punteada": 56.11,
+    "bolita-lab": 22.71,
+    "numeros-rojos": 28.19
+   }
+  },
+  {
+   "ts": "2026-12-03T20:30:01.392Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.6,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 35.34,
+    "linea-punteada": 58.11,
+    "bolita-lab": 22.71,
+    "numeros-rojos": 28.85
+   }
+  },
+  {
+   "ts": "2026-12-03T21:30:02.194Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.66,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.68,
+    "linea-punteada": 60.11,
+    "bolita-lab": 23.52,
+    "numeros-rojos": 28.85
+   }
+  },
+  {
+   "ts": "2026-12-03T22:30:01.303Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.66,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.76,
+    "linea-punteada": 59.45,
+    "bolita-lab": 23.52,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-03T23:30:01.802Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.7,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.76,
+    "linea-punteada": 59.45,
+    "bolita-lab": 23.52,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T00:30:02.204Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.7,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.76,
+    "linea-punteada": 58.11,
+    "bolita-lab": 23.52,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T01:30:02.037Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.66,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.76,
+    "linea-punteada": 57.45,
+    "bolita-lab": 23.52,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T02:30:02.103Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.66,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.76,
+    "linea-punteada": 55.86,
+    "bolita-lab": 23.52,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T03:30:01.956Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.66,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.76,
+    "linea-punteada": 55.86,
+    "bolita-lab": 23.52,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T04:30:01.113Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.66,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.8,
+    "linea-punteada": 55.86,
+    "bolita-lab": 23.6,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T05:30:01.522Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.68,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.8,
+    "linea-punteada": 58.97,
+    "bolita-lab": 23.54,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T06:30:01.740Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.68,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.78,
+    "linea-punteada": 58.97,
+    "bolita-lab": 23.54,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T08:37:18.225Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.68,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.78,
+    "linea-punteada": 58.97,
+    "bolita-lab": 23.54,
+    "numeros-rojos": 28.59
+   }
+  },
+  {
+   "ts": "2026-12-04T14:00:01.765Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.68,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.78,
+    "linea-punteada": 58.97,
+    "bolita-lab": 23.54,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T15:00:02.529Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.68,
+    "bolita-lab": 2.64,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.78,
+    "linea-punteada": 58.97,
+    "bolita-lab": 23.54,
+    "numeros-rojos": 28.9
+   }
+  },
+  {
+   "ts": "2026-12-04T17:58:00.931Z",
+   "p": {
+    "entender-chile": 5.3,
+    "linea-punteada": 4.76,
+    "bolita-lab": 2.68,
+    "numeros-rojos": 0.64
+   },
+   "r": {
+    "entender-chile": 34.79,
+    "linea-punteada": 62.77,
+    "bolita-lab": 26.21,
+    "numeros-rojos": 28.87
+   }
+  },
+  {
+   "ts": "2026-12-04T20:30:01.965Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.7,
+    "bolita-lab": 2.74,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.46,
+    "linea-punteada": 60.77,
+    "bolita-lab": 26.88,
+    "numeros-rojos": 28.87
+   }
+  },
+  {
+   "ts": "2026-12-04T21:30:02.131Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.76,
+    "bolita-lab": 2.74,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.46,
+    "linea-punteada": 62.1,
+    "bolita-lab": 28.46,
+    "numeros-rojos": 29.03
+   }
+  },
+  {
+   "ts": "2026-12-04T22:30:01.759Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.76,
+    "bolita-lab": 2.77,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.46,
+    "linea-punteada": 62.1,
+    "bolita-lab": 26.21,
+    "numeros-rojos": 29.03
+   }
+  },
+  {
+   "ts": "2026-12-04T23:30:01.313Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.76,
+    "bolita-lab": 2.77,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.46,
+    "linea-punteada": 62.1,
+    "bolita-lab": 24.88,
+    "numeros-rojos": 29.03
+   }
+  },
+  {
+   "ts": "2026-12-05T00:57:48.785Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.76,
+    "bolita-lab": 2.74,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.46,
+    "linea-punteada": 61.43,
+    "bolita-lab": 24.21,
+    "numeros-rojos": 29.03
+   }
+  },
+  {
+   "ts": "2026-12-05T01:30:01.988Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.76,
+    "bolita-lab": 2.77,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.46,
+    "linea-punteada": 61.43,
+    "bolita-lab": 24.88,
+    "numeros-rojos": 29.03
+   }
+  },
+  {
+   "ts": "2026-12-05T02:30:01.916Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.76,
+    "bolita-lab": 2.77,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.46,
+    "linea-punteada": 62.1,
+    "bolita-lab": 24.88,
+    "numeros-rojos": 29.03
+   }
+  },
+  {
+   "ts": "2026-12-05T04:00:02.028Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.76,
+    "bolita-lab": 2.77,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.46,
+    "linea-punteada": 61.43,
+    "bolita-lab": 24.88,
+    "numeros-rojos": 29.03
+   }
+  },
+  {
+   "ts": "2026-12-05T05:00:01.859Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.76,
+    "bolita-lab": 2.81,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.43,
+    "linea-punteada": 61.43,
+    "bolita-lab": 25.65,
+    "numeros-rojos": 29.03
+   }
+  },
+  {
+   "ts": "2026-12-05T06:00:02.110Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.77,
+    "bolita-lab": 2.81,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.43,
+    "linea-punteada": 61.9,
+    "bolita-lab": 25.65,
+    "numeros-rojos": 29.03
+   }
+  },
+  {
+   "ts": "2026-12-05T07:00:01.537Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.77,
+    "bolita-lab": 2.81,
+    "numeros-rojos": 0.66
+   },
+   "r": {
+    "entender-chile": 35.43,
+    "linea-punteada": 61.9,
+    "bolita-lab": 25.65,
+    "numeros-rojos": 29.08
+   }
+  },
+  {
+   "ts": "2026-12-05T09:00:01.800Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.77,
+    "bolita-lab": 2.81,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.43,
+    "linea-punteada": 61.9,
+    "bolita-lab": 25.65,
+    "numeros-rojos": 29.74
+   }
+  },
+  {
+   "ts": "2026-12-05T17:59:05.736Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.81,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.43,
+    "linea-punteada": 63.69,
+    "bolita-lab": 28.75,
+    "numeros-rojos": 29.14
+   }
+  },
+  {
+   "ts": "2026-12-05T18:30:01.999Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.81,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.12,
+    "linea-punteada": 63.69,
+    "bolita-lab": 28.75,
+    "numeros-rojos": 29.14
+   }
+  },
+  {
+   "ts": "2026-12-05T20:00:02.025Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.83,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.12,
+    "linea-punteada": 60.82,
+    "bolita-lab": 28.59,
+    "numeros-rojos": 29.14
+   }
+  },
+  {
+   "ts": "2026-12-05T21:00:01.372Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.83,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.12,
+    "linea-punteada": 60.82,
+    "bolita-lab": 28.59,
+    "numeros-rojos": 29.14
+   }
+  },
+  {
+   "ts": "2026-12-05T22:00:01.640Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.83,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.12,
+    "linea-punteada": 60.82,
+    "bolita-lab": 30.17,
+    "numeros-rojos": 29.14
+   }
+  },
+  {
+   "ts": "2026-12-05T23:00:01.248Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.86,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.12,
+    "linea-punteada": 60.82,
+    "bolita-lab": 30.84,
+    "numeros-rojos": 32.47
+   }
+  },
+  {
+   "ts": "2026-12-06T00:00:01.587Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.86,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.12,
+    "linea-punteada": 60.82,
+    "bolita-lab": 30.84,
+    "numeros-rojos": 32.47
+   }
+  },
+  {
+   "ts": "2026-12-06T01:00:01.712Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.86,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 60.15,
+    "bolita-lab": 27.82,
+    "numeros-rojos": 32.42
+   }
+  },
+  {
+   "ts": "2026-12-06T02:00:01.213Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.86,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 60.15,
+    "bolita-lab": 27.82,
+    "numeros-rojos": 32.42
+   }
+  },
+  {
+   "ts": "2026-12-06T03:00:02.045Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.81,
+    "bolita-lab": 2.86,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 60.15,
+    "bolita-lab": 27.82,
+    "numeros-rojos": 32.42
+   }
+  },
+  {
+   "ts": "2026-12-06T04:00:01.862Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.85,
+    "bolita-lab": 2.87,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 61.96,
+    "bolita-lab": 28.79,
+    "numeros-rojos": 32.42
+   }
+  },
+  {
+   "ts": "2026-12-06T05:30:01.501Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.85,
+    "bolita-lab": 2.87,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.18,
+    "linea-punteada": 61.96,
+    "bolita-lab": 28.79,
+    "numeros-rojos": 32.59
+   }
+  },
+  {
+   "ts": "2026-12-06T06:30:01.982Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.85,
+    "bolita-lab": 2.87,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.18,
+    "linea-punteada": 61.96,
+    "bolita-lab": 28.79,
+    "numeros-rojos": 32.59
+   }
+  },
+  {
+   "ts": "2026-12-06T07:31:53.547Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.88,
+    "bolita-lab": 2.87,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.18,
+    "linea-punteada": 62.63,
+    "bolita-lab": 28.79,
+    "numeros-rojos": 32.59
+   }
+  },
+  {
+   "ts": "2026-12-06T08:30:01.863Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.88,
+    "bolita-lab": 2.87,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.18,
+    "linea-punteada": 62.63,
+    "bolita-lab": 28.79,
+    "numeros-rojos": 32.59
+   }
+  },
+  {
+   "ts": "2026-12-06T09:30:01.936Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.88,
+    "bolita-lab": 2.87,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 61.71,
+    "bolita-lab": 28.7,
+    "numeros-rojos": 32.27
+   }
+  },
+  {
+   "ts": "2026-12-06T10:30:01.846Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.88,
+    "bolita-lab": 2.9,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 61.71,
+    "bolita-lab": 29.37,
+    "numeros-rojos": 32.27
+   }
+  },
+  {
+   "ts": "2026-12-06T11:30:01.816Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.88,
+    "bolita-lab": 2.9,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 61.71,
+    "bolita-lab": 29.37,
+    "numeros-rojos": 32.27
+   }
+  },
+  {
+   "ts": "2026-12-06T12:30:01.389Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.88,
+    "bolita-lab": 2.9,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 61.71,
+    "bolita-lab": 29.37,
+    "numeros-rojos": 32.27
+   }
+  },
+  {
+   "ts": "2026-12-06T13:30:01.969Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.88,
+    "bolita-lab": 2.9,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 61.71,
+    "bolita-lab": 29.37,
+    "numeros-rojos": 32.27
+   }
+  },
+  {
+   "ts": "2026-12-06T14:30:01.868Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.88,
+    "bolita-lab": 2.9,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.09,
+    "linea-punteada": 61.71,
+    "bolita-lab": 29.37,
+    "numeros-rojos": 32.27
+   }
+  },
+  {
+   "ts": "2026-12-06T17:09:09.906Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.89,
+    "bolita-lab": 2.91,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.16,
+    "linea-punteada": 62.55,
+    "bolita-lab": 32.26,
+    "numeros-rojos": 32.32
+   }
+  },
+  {
+   "ts": "2026-12-06T23:22:30.097Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.89,
+    "bolita-lab": 3.01,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 36.04,
+    "linea-punteada": 61.89,
+    "bolita-lab": 35.85,
+    "numeros-rojos": 31.65
+   }
+  },
+  {
+   "ts": "2026-12-07T02:00:01.747Z",
+   "p": {
+    "entender-chile": 5.35,
+    "linea-punteada": 4.89,
+    "bolita-lab": 3.03,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 61.57,
+    "bolita-lab": 33.61,
+    "numeros-rojos": 30.99
+   }
+  },
+  {
+   "ts": "2026-12-07T03:29:38.305Z",
+   "p": {
+    "linea-punteada": 7.29,
+    "entender-chile": 5.35,
+    "bolita-lab": 4.22,
+    "numeros-rojos": 0.65
+   },
+   "r": {
+    "linea-punteada": 62.53,
+    "entender-chile": 35.37,
+    "bolita-lab": 32.94,
+    "numeros-rojos": 30.95
+   }
+  },
+  {
+   "ts": "2026-12-07T04:00:01.703Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 4.89,
+    "bolita-lab": 3,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 61.57,
+    "bolita-lab": 32.94,
+    "numeros-rojos": 30.91
+   }
+  },
+  {
+   "ts": "2026-12-07T05:00:01.712Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 4.89,
+    "bolita-lab": 3,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 60.78,
+    "bolita-lab": 32.94,
+    "numeros-rojos": 30.91
+   }
+  },
+  {
+   "ts": "2026-12-07T06:00:01.468Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 4.89,
+    "bolita-lab": 3,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 60.78,
+    "bolita-lab": 32.87,
+    "numeros-rojos": 29.95
+   }
+  },
+  {
+   "ts": "2026-12-07T08:10:08.729Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 4.89,
+    "bolita-lab": 2.98,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.37,
+    "linea-punteada": 61.63,
+    "bolita-lab": 34.35,
+    "numeros-rojos": 29.95
+   }
+  },
+  {
+   "ts": "2026-12-07T21:53:53.038Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 5.02,
+    "bolita-lab": 3.02,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.27,
+    "linea-punteada": 63.68,
+    "bolita-lab": 35.26,
+    "numeros-rojos": 32.6
+   }
+  },
+  {
+   "ts": "2026-12-08T07:42:22.081Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 5.06,
+    "bolita-lab": 3.05,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.26,
+    "linea-punteada": 63.56,
+    "bolita-lab": 34.93,
+    "numeros-rojos": 35.89
+   }
+  },
+  {
+   "ts": "2026-12-08T20:27:04.629Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 5.24,
+    "bolita-lab": 3.05,
+    "numeros-rojos": 0.7
+   },
+   "r": {
+    "entender-chile": 35.26,
+    "linea-punteada": 69.71,
+    "bolita-lab": 34.12,
+    "numeros-rojos": 35.9
+   }
+  },
+  {
+   "ts": "2026-12-09T02:32:48.904Z",
+   "p": {
+    "linea-punteada": 7.93,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.08,
+    "numeros-rojos": 0.65
+   },
+   "r": {
+    "linea-punteada": 72.91,
+    "entender-chile": 35.66,
+    "bolita-lab": 34.9,
+    "numeros-rojos": 36.3
+   }
+  },
+  {
+   "ts": "2026-12-09T03:30:01.113Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 5.31,
+    "bolita-lab": 3.08,
+    "numeros-rojos": 0.72
+   },
+   "r": {
+    "entender-chile": 35.66,
+    "linea-punteada": 70.38,
+    "bolita-lab": 34.9,
+    "numeros-rojos": 36.21
+   }
+  },
+  {
+   "ts": "2026-12-09T04:30:01.051Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 5.31,
+    "bolita-lab": 3.08,
+    "numeros-rojos": 0.72
+   },
+   "r": {
+    "entender-chile": 35.66,
+    "linea-punteada": 70.38,
+    "bolita-lab": 34.9,
+    "numeros-rojos": 36.21
+   }
+  },
+  {
+   "ts": "2026-12-09T05:45:03.118Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 5.31,
+    "bolita-lab": 3.09,
+    "numeros-rojos": 0.72
+   },
+   "r": {
+    "entender-chile": 35.52,
+    "linea-punteada": 71.88,
+    "bolita-lab": 35.03,
+    "numeros-rojos": 36.21
+   }
+  },
+  {
+   "ts": "2026-12-09T06:30:02.029Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 5.31,
+    "bolita-lab": 3.09,
+    "numeros-rojos": 0.72
+   },
+   "r": {
+    "entender-chile": 35.66,
+    "linea-punteada": 71.88,
+    "bolita-lab": 35.03,
+    "numeros-rojos": 36.21
+   }
+  },
+  {
+   "ts": "2026-12-09T20:58:11.214Z",
+   "p": {
+    "entender-chile": 5.51,
+    "linea-punteada": 5.46,
+    "bolita-lab": 3.09,
+    "numeros-rojos": 0.72
+   },
+   "r": {
+    "entender-chile": 35.66,
+    "linea-punteada": 75.1,
+    "bolita-lab": 35.91,
+    "numeros-rojos": 36.46
+   }
+  },
+  {
+   "ts": "2026-12-10T09:37:12.653Z",
+   "p": {
+    "linea-punteada": 5.61,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.09,
+    "numeros-rojos": 0.75
+   },
+   "r": {
+    "linea-punteada": 79.67,
+    "entender-chile": 35.71,
+    "bolita-lab": 34.71,
+    "numeros-rojos": 37.23
+   }
+  },
+  {
+   "ts": "2026-12-11T03:27:27.484Z",
+   "p": {
+    "linea-punteada": 6.19,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.1,
+    "numeros-rojos": 0.75
+   },
+   "r": {
+    "linea-punteada": 86.02,
+    "entender-chile": 35.62,
+    "bolita-lab": 33.99,
+    "numeros-rojos": 36.53
+   }
+  },
+  {
+   "ts": "2026-12-11T20:53:08.340Z",
+   "p": {
+    "linea-punteada": 6.25,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.1,
+    "numeros-rojos": 1.36
+   },
+   "r": {
+    "linea-punteada": 85.06,
+    "entender-chile": 30.17,
+    "bolita-lab": 33.05,
+    "numeros-rojos": 49.5
+   }
+  },
+  {
+   "ts": "2026-12-12T11:06:09.939Z",
+   "p": {
+    "linea-punteada": 6.35,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.11,
+    "numeros-rojos": 1.66
+   },
+   "r": {
+    "linea-punteada": 86.36,
+    "entender-chile": 30.19,
+    "bolita-lab": 32.81,
+    "numeros-rojos": 60.87
+   }
+  },
+  {
+   "ts": "2026-12-13T02:55:03.291Z",
+   "p": {
+    "linea-punteada": 6.5,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.21,
+    "numeros-rojos": 2.1
+   },
+   "r": {
+    "linea-punteada": 88.89,
+    "entender-chile": 24.76,
+    "bolita-lab": 33.92,
+    "numeros-rojos": 73.88
+   }
+  },
+  {
+   "ts": "2026-12-13T17:42:22.439Z",
+   "p": {
+    "linea-punteada": 6.64,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.23,
+    "numeros-rojos": 2.7
+   },
+   "r": {
+    "linea-punteada": 89.59,
+    "entender-chile": 19.84,
+    "bolita-lab": 34.31,
+    "numeros-rojos": 86.22
+   }
+  },
+  {
+   "ts": "2026-12-14T01:03:35.640Z",
+   "p": {
+    "linea-punteada": 9.92,
+    "numeros-rojos": 9,
+    "entender-chile": 5.51,
+    "bolita-lab": 4.62
+   },
+   "r": {
+    "linea-punteada": 91.41,
+    "numeros-rojos": 86.22,
+    "entender-chile": 19.84,
+    "bolita-lab": 33.64
+   }
+  },
+  {
+   "ts": "2026-12-14T02:00:01.491Z",
+   "p": {
+    "numeros-rojos": 9,
+    "linea-punteada": 6.64,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.31
+   },
+   "r": {
+    "numeros-rojos": 86.22,
+    "linea-punteada": 89.59,
+    "entender-chile": 19.84,
+    "bolita-lab": 33.64
+   }
+  },
+  {
+   "ts": "2026-12-14T03:00:01.063Z",
+   "p": {
+    "numeros-rojos": 9.07,
+    "linea-punteada": 6.64,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.31
+   },
+   "r": {
+    "numeros-rojos": 92.09,
+    "linea-punteada": 89.59,
+    "entender-chile": 19.84,
+    "bolita-lab": 33.64
+   }
+  },
+  {
+   "ts": "2026-12-14T04:00:01.934Z",
+   "p": {
+    "numeros-rojos": 9.07,
+    "linea-punteada": 6.64,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.32
+   },
+   "r": {
+    "numeros-rojos": 92.09,
+    "linea-punteada": 90.68,
+    "entender-chile": 19.84,
+    "bolita-lab": 35.57
+   }
+  },
+  {
+   "ts": "2026-12-14T05:00:01.087Z",
+   "p": {
+    "numeros-rojos": 9.13,
+    "linea-punteada": 6.64,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.32
+   },
+   "r": {
+    "numeros-rojos": 92.09,
+    "linea-punteada": 90.68,
+    "entender-chile": 19.84,
+    "bolita-lab": 35.57
+   }
+  },
+  {
+   "ts": "2026-12-14T06:00:01.950Z",
+   "p": {
+    "numeros-rojos": 9.13,
+    "linea-punteada": 6.64,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.32
+   },
+   "r": {
+    "numeros-rojos": 92.09,
+    "linea-punteada": 90.68,
+    "entender-chile": 19.84,
+    "bolita-lab": 35.57
+   }
+  },
+  {
+   "ts": "2026-12-14T07:53:48.106Z",
+   "p": {
+    "numeros-rojos": 9.13,
+    "linea-punteada": 6.64,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.32
+   },
+   "r": {
+    "numeros-rojos": 92.09,
+    "linea-punteada": 90.68,
+    "entender-chile": 19.84,
+    "bolita-lab": 35.57
+   }
+  },
+  {
+   "ts": "2026-12-15T03:10:05.761Z",
+   "p": {
+    "linea-punteada": 9.98,
+    "entender-chile": 5.51,
+    "bolita-lab": 4.64,
+    "numeros-rojos": 4.43
+   },
+   "r": {
+    "linea-punteada": 89.45,
+    "entender-chile": 14.99,
+    "bolita-lab": 33.1,
+    "numeros-rojos": 93.33
+   }
+  },
+  {
+   "ts": "2026-12-15T05:07:08.188Z",
+   "p": {
+    "numeros-rojos": 16.58,
+    "linea-punteada": 6.68,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.36
+   },
+   "r": {
+    "numeros-rojos": 92.37,
+    "linea-punteada": 88.52,
+    "entender-chile": 14.99,
+    "bolita-lab": 33.77
+   }
+  },
+  {
+   "ts": "2026-12-15T11:50:01.200Z",
+   "p": {
+    "numeros-rojos": 16.64,
+    "linea-punteada": 6.72,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.36
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 89.22,
+    "entender-chile": 14.98,
+    "bolita-lab": 32.82
+   }
+  },
+  {
+   "ts": "2026-12-16T01:11:22.314Z",
+   "p": {
+    "numeros-rojos": 16.82,
+    "linea-punteada": 6.82,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.36
+   },
+   "r": {
+    "numeros-rojos": 90,
+    "linea-punteada": 85.98,
+    "entender-chile": 10.23,
+    "bolita-lab": 35.26
+   }
+  },
+  {
+   "ts": "2026-12-16T12:24:22.149Z",
+   "p": {
+    "numeros-rojos": 16.9,
+    "linea-punteada": 6.9,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.36
+   },
+   "r": {
+    "numeros-rojos": 90,
+    "linea-punteada": 85.53,
+    "entender-chile": 9.82,
+    "bolita-lab": 32.83
+   }
+  },
+  {
+   "ts": "2026-12-16T21:43:58.473Z",
+   "p": {
+    "numeros-rojos": 17.01,
+    "linea-punteada": 7.08,
+    "entender-chile": 5.51,
+    "bolita-lab": 3.37
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 87.54,
+    "entender-chile": 4.99,
+    "bolita-lab": 34.15
+   }
+  },
+  {
+   "ts": "2026-12-17T02:24:34.598Z",
+   "p": {
+    "numeros-rojos": 17.08,
+    "linea-punteada": 7.15,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.37
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 88.87,
+    "entender-chile": 5.66,
+    "bolita-lab": 34.15
+   }
+  },
+  {
+   "ts": "2026-12-17T09:50:15.661Z",
+   "p": {
+    "numeros-rojos": 17.32,
+    "linea-punteada": 7.17,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.37
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 87.81,
+    "entender-chile": 0.83,
+    "bolita-lab": 32.4
+   }
+  },
+  {
+   "ts": "2026-12-17T12:30:01.981Z",
+   "p": {
+    "numeros-rojos": 26.76,
+    "linea-punteada": 7.17,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.37
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 87.81,
+    "entender-chile": 0.83,
+    "bolita-lab": 32.4
+   }
+  },
+  {
+   "ts": "2026-12-18T03:30:01.424Z",
+   "p": {
+    "numeros-rojos": 29.72,
+    "linea-punteada": 7.32,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.38
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 78.25,
+    "entender-chile": 0.8,
+    "bolita-lab": 32.3
+   }
+  },
+  {
+   "ts": "2026-12-18T04:30:02.035Z",
+   "p": {
+    "numeros-rojos": 29.72,
+    "linea-punteada": 7.33,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.38
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 79.71,
+    "entender-chile": 0.8,
+    "bolita-lab": 32.3
+   }
+  },
+  {
+   "ts": "2026-12-18T05:30:01.192Z",
+   "p": {
+    "numeros-rojos": 29.72,
+    "linea-punteada": 7.33,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.38
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 79.71,
+    "entender-chile": 0.8,
+    "bolita-lab": 32.33
+   }
+  },
+  {
+   "ts": "2026-12-18T06:35:39.798Z",
+   "p": {
+    "numeros-rojos": 29.74,
+    "linea-punteada": 7.33,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.38
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 79.71,
+    "entender-chile": 0.8,
+    "bolita-lab": 32.33
+   }
+  },
+  {
+   "ts": "2026-12-18T07:30:01.939Z",
+   "p": {
+    "numeros-rojos": 29.77,
+    "linea-punteada": 7.33,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.38
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 79.71,
+    "entender-chile": 0.8,
+    "bolita-lab": 32.33
+   }
+  },
+  {
+   "ts": "2026-12-18T08:30:01.903Z",
+   "p": {
+    "numeros-rojos": 29.77,
+    "linea-punteada": 7.33,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.38
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 79.71,
+    "entender-chile": 0.8,
+    "bolita-lab": 32.33
+   }
+  },
+  {
+   "ts": "2026-12-18T09:30:01.876Z",
+   "p": {
+    "numeros-rojos": 29.77,
+    "linea-punteada": 7.33,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.38
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 79.71,
+    "entender-chile": 0.8,
+    "bolita-lab": 32.33
+   }
+  },
+  {
+   "ts": "2026-12-18T13:52:26.081Z",
+   "p": {
+    "numeros-rojos": 29.8,
+    "linea-punteada": 7.33,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.38
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 79.71,
+    "entender-chile": 0.8,
+    "bolita-lab": 32.33
+   }
+  },
+  {
+   "ts": "2026-12-18T18:54:19.872Z",
+   "p": {
+    "numeros-rojos": 29.88,
+    "linea-punteada": 7.4,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.38
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 82.57,
+    "entender-chile": 0.8,
+    "bolita-lab": 32.94
+   }
+  },
+  {
+   "ts": "2026-12-18T22:47:47.682Z",
+   "p": {
+    "numeros-rojos": 29.91,
+    "linea-punteada": 7.4,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.42
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 76.45,
+    "entender-chile": 0.74,
+    "bolita-lab": 35.56
+   }
+  },
+  {
+   "ts": "2026-12-19T02:10:14.495Z",
+   "p": {
+    "numeros-rojos": 29.91,
+    "linea-punteada": 7.4,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.42
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 76.45,
+    "entender-chile": 0.74,
+    "bolita-lab": 35.56
+   }
+  },
+  {
+   "ts": "2026-12-19T07:54:21.654Z",
+   "p": {
+    "numeros-rojos": 29.95,
+    "linea-punteada": 7.4,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.48
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 76.76,
+    "entender-chile": 0.74,
+    "bolita-lab": 36.93
+   }
+  },
+  {
+   "ts": "2026-12-19T14:10:34.007Z",
+   "p": {
+    "numeros-rojos": 30.05,
+    "linea-punteada": 7.4,
+    "entender-chile": 5.56,
+    "bolita-lab": 3.48
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 73.65,
+    "entender-chile": 0.72,
+    "bolita-lab": 34.13
+   }
+  },
+  {
+   "ts": "2026-12-19T17:00:01.852Z",
+   "p": {
+    "numeros-rojos": 33.8,
+    "linea-punteada": 7.45,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.5
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 76.92,
+    "entender-chile": 1.39,
+    "bolita-lab": 37.56
+   }
+  },
+  {
+   "ts": "2026-12-19T18:26:01.813Z",
+   "p": {
+    "numeros-rojos": 33.8,
+    "linea-punteada": 7.48,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.49
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 77.59,
+    "entender-chile": 1.39,
+    "bolita-lab": 34.13
+   }
+  },
+  {
+   "ts": "2026-12-19T19:00:01.155Z",
+   "p": {
+    "numeros-rojos": 33.8,
+    "linea-punteada": 7.48,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.5
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 77.59,
+    "entender-chile": 1.39,
+    "bolita-lab": 37.56
+   }
+  },
+  {
+   "ts": "2026-12-19T20:00:01.858Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 7.48,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.5
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 77.59,
+    "entender-chile": 1.39,
+    "bolita-lab": 37.56
+   }
+  },
+  {
+   "ts": "2026-12-19T22:08:28.846Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 7.65,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.5
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 80.92,
+    "entender-chile": 1.39,
+    "bolita-lab": 39.14
+   }
+  },
+  {
+   "ts": "2026-12-19T23:00:02.065Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 7.78,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 83.59,
+    "entender-chile": 1.39,
+    "bolita-lab": 40.48
+   }
+  },
+  {
+   "ts": "2026-12-20T00:57:37.498Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 7.88,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 85.59,
+    "entender-chile": 1.39,
+    "bolita-lab": 40.48
+   }
+  },
+  {
+   "ts": "2026-12-20T01:00:01.646Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 7.88,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 85.59,
+    "entender-chile": 1.39,
+    "bolita-lab": 40.48
+   }
+  },
+  {
+   "ts": "2026-12-20T02:00:01.188Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 7.92,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 86.25,
+    "entender-chile": 1.39,
+    "bolita-lab": 40.48
+   }
+  },
+  {
+   "ts": "2026-12-20T06:19:34.805Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 8.22,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 89.67,
+    "entender-chile": 1.37,
+    "bolita-lab": 34.02
+   }
+  },
+  {
+   "ts": "2026-12-20T07:00:01.206Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 8.12,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.58
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 87.67,
+    "entender-chile": 1.37,
+    "bolita-lab": 35.08
+   }
+  },
+  {
+   "ts": "2026-12-20T08:00:01.782Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 8.09,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.58
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 87,
+    "entender-chile": 1.37,
+    "bolita-lab": 35.08
+   }
+  },
+  {
+   "ts": "2026-12-20T09:00:01.897Z",
+   "p": {
+    "numeros-rojos": 36.59,
+    "linea-punteada": 8.09,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.58
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 87,
+    "entender-chile": 1.37,
+    "bolita-lab": 35.08
+   }
+  },
+  {
+   "ts": "2026-12-20T10:00:01.287Z",
+   "p": {
+    "numeros-rojos": 36.58,
+    "linea-punteada": 8.12,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 87.67,
+    "entender-chile": 1.37,
+    "bolita-lab": 35.08
+   }
+  },
+  {
+   "ts": "2026-12-20T13:19:02.141Z",
+   "p": {
+    "numeros-rojos": 36.62,
+    "linea-punteada": 8.22,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 89.67,
+    "entender-chile": 1.37,
+    "bolita-lab": 35.08
+   }
+  },
+  {
+   "ts": "2026-12-20T14:00:01.880Z",
+   "p": {
+    "numeros-rojos": 36.62,
+    "linea-punteada": 8.26,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 90.34,
+    "entender-chile": 1.37,
+    "bolita-lab": 35.08
+   }
+  },
+  {
+   "ts": "2026-12-20T15:00:01.913Z",
+   "p": {
+    "numeros-rojos": 36.62,
+    "linea-punteada": 8.29,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 91,
+    "entender-chile": 1.37,
+    "bolita-lab": 35.08
+   }
+  },
+  {
+   "ts": "2026-12-20T16:00:01.411Z",
+   "p": {
+    "numeros-rojos": 36.65,
+    "linea-punteada": 8.49,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.57
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 36.67
+   }
+  },
+  {
+   "ts": "2026-12-20T17:00:01.917Z",
+   "p": {
+    "numeros-rojos": 36.65,
+    "linea-punteada": 8.49,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.61
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 38.23
+   }
+  },
+  {
+   "ts": "2026-12-20T18:22:19.491Z",
+   "p": {
+    "numeros-rojos": 36.65,
+    "linea-punteada": 8.49,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.61
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.31
+   }
+  },
+  {
+   "ts": "2026-12-20T19:00:02.076Z",
+   "p": {
+    "numeros-rojos": 36.69,
+    "linea-punteada": 8.49,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.61
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 33.31
+   }
+  },
+  {
+   "ts": "2026-12-20T20:00:01.858Z",
+   "p": {
+    "numeros-rojos": 37.57,
+    "linea-punteada": 8.49,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.62
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 33.31
+   }
+  },
+  {
+   "ts": "2026-12-20T21:00:01.575Z",
+   "p": {
+    "numeros-rojos": 37.57,
+    "linea-punteada": 8.49,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 93.33,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 32.64
+   }
+  },
+  {
+   "ts": "2026-12-20T22:30:01.175Z",
+   "p": {
+    "numeros-rojos": 37.57,
+    "linea-punteada": 8.49,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 34.23
+   }
+  },
+  {
+   "ts": "2026-12-20T23:30:02.179Z",
+   "p": {
+    "numeros-rojos": 37.57,
+    "linea-punteada": 8.53,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 34.23
+   }
+  },
+  {
+   "ts": "2026-12-21T00:30:01.520Z",
+   "p": {
+    "numeros-rojos": 37.6,
+    "linea-punteada": 8.56,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 34.23
+   }
+  },
+  {
+   "ts": "2026-12-21T02:04:11.214Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 8.59,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 31.31
+   }
+  },
+  {
+   "ts": "2026-12-21T03:00:02.011Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 8.59,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 95.68,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 31.31
+   }
+  },
+  {
+   "ts": "2026-12-21T04:00:01.691Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 8.69,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 95.68,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 31.31
+   }
+  },
+  {
+   "ts": "2026-12-21T05:00:01.260Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 8.72,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 95.68,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 30.04
+   }
+  },
+  {
+   "ts": "2026-12-21T06:00:02.053Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 8.76,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.76
+   }
+  },
+  {
+   "ts": "2026-12-21T07:00:01.431Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 8.76,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.76
+   }
+  },
+  {
+   "ts": "2026-12-21T08:53:45.609Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 8.76,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.76
+   }
+  },
+  {
+   "ts": "2026-12-21T09:00:01.419Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 8.76,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.76
+   }
+  },
+  {
+   "ts": "2026-12-21T10:00:01.800Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 8.76,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.76
+   }
+  },
+  {
+   "ts": "2026-12-21T11:16:42.706Z",
+   "p": {
+    "numeros-rojos": 37.64,
+    "linea-punteada": 13.13,
+    "entender-chile": 5.61,
+    "bolita-lab": 5
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.76
+   }
+  },
+  {
+   "ts": "2026-12-21T14:30:01.717Z",
+   "p": {
+    "numeros-rojos": 37.61,
+    "linea-punteada": 8.86,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.76
+   }
+  },
+  {
+   "ts": "2026-12-21T15:30:02.158Z",
+   "p": {
+    "numeros-rojos": 37.61,
+    "linea-punteada": 8.87,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 96.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.76
+   }
+  },
+  {
+   "ts": "2026-12-21T16:30:01.448Z",
+   "p": {
+    "numeros-rojos": 37.61,
+    "linea-punteada": 8.87,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 100,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.76
+   }
+  },
+  {
+   "ts": "2026-12-21T17:30:01.935Z",
+   "p": {
+    "numeros-rojos": 37.61,
+    "linea-punteada": 8.94,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 100,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 31.68
+   }
+  },
+  {
+   "ts": "2026-12-21T18:56:54.878Z",
+   "p": {
+    "numeros-rojos": 37.61,
+    "linea-punteada": 8.91,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 100,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 31.68
+   }
+  },
+  {
+   "ts": "2026-12-21T19:30:01.410Z",
+   "p": {
+    "numeros-rojos": 37.61,
+    "linea-punteada": 8.91,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.59
+   },
+   "r": {
+    "numeros-rojos": 100,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 31.68
+   }
+  },
+  {
+   "ts": "2026-12-21T20:30:02.342Z",
+   "p": {
+    "numeros-rojos": 37.88,
+    "linea-punteada": 8.91,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.6
+   },
+   "r": {
+    "numeros-rojos": 100,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 31.68
+   }
+  },
+  {
+   "ts": "2026-12-22T01:25:40.878Z",
+   "p": {
+    "numeros-rojos": 37.95,
+    "linea-punteada": 8.94,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.6
+   },
+   "r": {
+    "numeros-rojos": 100,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 31.68
+   }
+  },
+  {
+   "ts": "2026-12-22T02:30:01.590Z",
+   "p": {
+    "numeros-rojos": 37.95,
+    "linea-punteada": 8.94,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.6
+   },
+   "r": {
+    "numeros-rojos": 100,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.27
+   }
+  },
+  {
+   "ts": "2026-12-22T03:30:01.865Z",
+   "p": {
+    "numeros-rojos": 37.95,
+    "linea-punteada": 8.94,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.6
+   },
+   "r": {
+    "numeros-rojos": 85.33,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.2
+   }
+  },
+  {
+   "ts": "2026-12-22T04:30:01.807Z",
+   "p": {
+    "numeros-rojos": 37.95,
+    "linea-punteada": 8.94,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.6
+   },
+   "r": {
+    "numeros-rojos": 85.33,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 30.2
+   }
+  },
+  {
+   "ts": "2026-12-22T08:53:20.057Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 8.95,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.6
+   },
+   "r": {
+    "numeros-rojos": 92.33,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 29.53
+   }
+  },
+  {
+   "ts": "2026-12-22T16:45:33.016Z",
+   "p": {
+    "numeros-rojos": 37.98,
+    "linea-punteada": 9.03,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.6
+   },
+   "r": {
+    "numeros-rojos": 90.12,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 32.1
+   }
+  },
+  {
+   "ts": "2026-12-22T21:57:33.308Z",
+   "p": {
+    "numeros-rojos": 37.98,
+    "linea-punteada": 9.06,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.6
+   },
+   "r": {
+    "numeros-rojos": 90.12,
+    "linea-punteada": 100,
+    "entender-chile": 1.38,
+    "bolita-lab": 33.69
+   }
+  },
+  {
+   "ts": "2026-12-23T01:30:01.276Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.2,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.68
+   },
+   "r": {
+    "numeros-rojos": 77.5,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 32.58
+   }
+  },
+  {
+   "ts": "2026-12-23T02:30:01.210Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.2,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.71
+   },
+   "r": {
+    "numeros-rojos": 77.5,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.24
+   }
+  },
+  {
+   "ts": "2026-12-23T03:30:01.158Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.23,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.71
+   },
+   "r": {
+    "numeros-rojos": 77.5,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.24
+   }
+  },
+  {
+   "ts": "2026-12-23T04:30:02.008Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.23,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.71
+   },
+   "r": {
+    "numeros-rojos": 77.5,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.24
+   }
+  },
+  {
+   "ts": "2026-12-23T05:30:01.068Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.23,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.71
+   },
+   "r": {
+    "numeros-rojos": 77.81,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.39
+   }
+  },
+  {
+   "ts": "2026-12-23T06:30:01.571Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.23,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.71
+   },
+   "r": {
+    "numeros-rojos": 77.81,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.39
+   }
+  },
+  {
+   "ts": "2026-12-23T07:30:01.290Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.27,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.71
+   },
+   "r": {
+    "numeros-rojos": 77.81,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.39
+   }
+  },
+  {
+   "ts": "2026-12-23T09:59:01.183Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.27,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.71
+   },
+   "r": {
+    "numeros-rojos": 77.81,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.39
+   }
+  },
+  {
+   "ts": "2026-12-23T17:16:30.978Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.38,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 76.67,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 34.09
+   }
+  },
+  {
+   "ts": "2026-12-23T21:58:37.841Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.38,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 69.49,
+    "linea-punteada": 100,
+    "entender-chile": 1.37,
+    "bolita-lab": 33.42
+   }
+  },
+  {
+   "ts": "2026-12-24T02:38:16.063Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.41,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 68.15,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 33.42
+   }
+  },
+  {
+   "ts": "2026-12-24T03:00:01.569Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.44,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 68.15,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 33.42
+   }
+  },
+  {
+   "ts": "2026-12-24T04:00:01.912Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.44,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 68.15,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 33.42
+   }
+  },
+  {
+   "ts": "2026-12-24T05:00:01.736Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.44,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 68.15,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 33.42
+   }
+  },
+  {
+   "ts": "2026-12-24T06:00:01.308Z",
+   "p": {
+    "numeros-rojos": 38.02,
+    "linea-punteada": 9.44,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 68.15,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 33.52
+   }
+  },
+  {
+   "ts": "2026-12-24T10:22:49.573Z",
+   "p": {
+    "numeros-rojos": 38.06,
+    "linea-punteada": 9.45,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 62.23,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 33.48
+   }
+  },
+  {
+   "ts": "2026-12-24T14:00:01.064Z",
+   "p": {
+    "numeros-rojos": 38.06,
+    "linea-punteada": 9.45,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 60.9,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 33.48
+   }
+  },
+  {
+   "ts": "2026-12-24T15:00:01.218Z",
+   "p": {
+    "numeros-rojos": 38.06,
+    "linea-punteada": 9.45,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.72
+   },
+   "r": {
+    "numeros-rojos": 60.9,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 33.48
+   }
+  },
+  {
+   "ts": "2026-12-24T16:00:01.166Z",
+   "p": {
+    "numeros-rojos": 38.06,
+    "linea-punteada": 9.45,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.73
+   },
+   "r": {
+    "numeros-rojos": 60.9,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 35.99
+   }
+  },
+  {
+   "ts": "2026-12-24T17:44:14.972Z",
+   "p": {
+    "numeros-rojos": 38.06,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.73
+   },
+   "r": {
+    "numeros-rojos": 64.38,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 35.99
+   }
+  },
+  {
+   "ts": "2026-12-24T18:00:01.103Z",
+   "p": {
+    "numeros-rojos": 38.06,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.73
+   },
+   "r": {
+    "numeros-rojos": 64.38,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 35.99
+   }
+  },
+  {
+   "ts": "2026-12-24T19:00:01.418Z",
+   "p": {
+    "numeros-rojos": 38.06,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.73
+   },
+   "r": {
+    "numeros-rojos": 64.38,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 35.99
+   }
+  },
+  {
+   "ts": "2026-12-24T20:00:01.331Z",
+   "p": {
+    "numeros-rojos": 38.06,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.76
+   },
+   "r": {
+    "numeros-rojos": 64.38,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 36.65
+   }
+  },
+  {
+   "ts": "2026-12-24T21:00:01.793Z",
+   "p": {
+    "numeros-rojos": 38.12,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.76
+   },
+   "r": {
+    "numeros-rojos": 65.71,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 36.65
+   }
+  },
+  {
+   "ts": "2026-12-24T22:54:13.118Z",
+   "p": {
+    "numeros-rojos": 38.12,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.76
+   },
+   "r": {
+    "numeros-rojos": 69.04,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 38.24
+   }
+  },
+  {
+   "ts": "2026-12-25T00:00:01.843Z",
+   "p": {
+    "numeros-rojos": 38.16,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.76
+   },
+   "r": {
+    "numeros-rojos": 69.71,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 38.24
+   }
+  },
+  {
+   "ts": "2026-12-25T01:00:01.184Z",
+   "p": {
+    "numeros-rojos": 38.16,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.76
+   },
+   "r": {
+    "numeros-rojos": 69.71,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 38.24
+   }
+  },
+  {
+   "ts": "2026-12-25T02:00:01.526Z",
+   "p": {
+    "numeros-rojos": 38.16,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.79
+   },
+   "r": {
+    "numeros-rojos": 69.71,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 38.91
+   }
+  },
+  {
+   "ts": "2026-12-25T03:06:26.237Z",
+   "p": {
+    "numeros-rojos": 38.16,
+    "linea-punteada": 9.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.79
+   },
+   "r": {
+    "numeros-rojos": 70.4,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 39.07
+   }
+  },
+  {
+   "ts": "2026-12-25T04:00:01.154Z",
+   "p": {
+    "numeros-rojos": 38.16,
+    "linea-punteada": 9.6,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.79
+   },
+   "r": {
+    "numeros-rojos": 57.1,
+    "linea-punteada": 100,
+    "entender-chile": 0.69,
+    "bolita-lab": 36.46
+   }
+  },
+  {
+   "ts": "2026-12-25T05:00:01.802Z",
+   "p": {
+    "numeros-rojos": 38.16,
+    "linea-punteada": 9.6,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.79
+   },
+   "r": {
+    "numeros-rojos": 57.79,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 36.62
+   }
+  },
+  {
+   "ts": "2026-12-25T06:00:01.663Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.79
+   },
+   "r": {
+    "numeros-rojos": 58.46,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 36.59
+   }
+  },
+  {
+   "ts": "2026-12-25T07:00:01.848Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.79
+   },
+   "r": {
+    "numeros-rojos": 55.25,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 36.59
+   }
+  },
+  {
+   "ts": "2026-12-25T10:00:01.433Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.79
+   },
+   "r": {
+    "numeros-rojos": 54.58,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 36.59
+   }
+  },
+  {
+   "ts": "2026-12-25T17:45:17.145Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.64,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.8
+   },
+   "r": {
+    "numeros-rojos": 57.41,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 37.22
+   }
+  },
+  {
+   "ts": "2026-12-25T19:00:02.015Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.64,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.8
+   },
+   "r": {
+    "numeros-rojos": 50.99,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 36.61
+   }
+  },
+  {
+   "ts": "2026-12-25T20:00:01.368Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.64,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 50.99,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 36.61
+   }
+  },
+  {
+   "ts": "2026-12-25T21:00:01.572Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.64,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 50.99,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 36.61
+   }
+  },
+  {
+   "ts": "2026-12-25T22:54:23.894Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.67,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 50.32,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.77
+   }
+  },
+  {
+   "ts": "2026-12-25T23:00:01.593Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.67,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 50.32,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.77
+   }
+  },
+  {
+   "ts": "2026-12-26T00:00:01.847Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.7,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 50.32,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.77
+   }
+  },
+  {
+   "ts": "2026-12-26T01:00:01.750Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.7,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 50.32,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.77
+   }
+  },
+  {
+   "ts": "2026-12-26T02:59:41.025Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.71,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.82
+   },
+   "r": {
+    "numeros-rojos": 50.32,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.77
+   }
+  },
+  {
+   "ts": "2026-12-26T03:00:01.736Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.7,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.82
+   },
+   "r": {
+    "numeros-rojos": 50.32,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.77
+   }
+  },
+  {
+   "ts": "2026-12-26T04:00:01.672Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.7,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.82
+   },
+   "r": {
+    "numeros-rojos": 50.56,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.77
+   }
+  },
+  {
+   "ts": "2026-12-26T05:00:01.578Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.71,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.82
+   },
+   "r": {
+    "numeros-rojos": 50.56,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.77
+   }
+  },
+  {
+   "ts": "2026-12-26T06:00:01.453Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.71,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.82
+   },
+   "r": {
+    "numeros-rojos": 50.56,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.81
+   }
+  },
+  {
+   "ts": "2026-12-26T07:00:01.138Z",
+   "p": {
+    "numeros-rojos": 38.19,
+    "linea-punteada": 9.71,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.82
+   },
+   "r": {
+    "numeros-rojos": 50.56,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 32.81
+   }
+  },
+  {
+   "ts": "2026-12-26T16:24:34.889Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.74,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 50.07,
+    "linea-punteada": 100,
+    "entender-chile": 0.7,
+    "bolita-lab": 33.19
+   }
+  },
+  {
+   "ts": "2026-12-26T17:30:01.855Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.75,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 45.26,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.76
+   }
+  },
+  {
+   "ts": "2026-12-26T18:30:01.276Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.78,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 45.26,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 33.19
+   }
+  },
+  {
+   "ts": "2026-12-26T19:30:02.020Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.78,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.83
+   },
+   "r": {
+    "numeros-rojos": 45.26,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.76
+   }
+  },
+  {
+   "ts": "2026-12-26T20:30:01.631Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.78,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.86
+   },
+   "r": {
+    "numeros-rojos": 45.26,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.76
+   }
+  },
+  {
+   "ts": "2026-12-26T21:30:01.109Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.78,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.86
+   },
+   "r": {
+    "numeros-rojos": 45.26,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.35
+   }
+  },
+  {
+   "ts": "2026-12-26T22:30:01.963Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.78,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.86
+   },
+   "r": {
+    "numeros-rojos": 45.26,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.35
+   }
+  },
+  {
+   "ts": "2026-12-26T23:30:01.801Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.78,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.86
+   },
+   "r": {
+    "numeros-rojos": 45.26,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.02
+   }
+  },
+  {
+   "ts": "2026-12-27T00:59:33.441Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.78,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.89
+   },
+   "r": {
+    "numeros-rojos": 45.26,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.68
+   }
+  },
+  {
+   "ts": "2026-12-27T02:00:01.339Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.78,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.89
+   },
+   "r": {
+    "numeros-rojos": 45.26,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.68
+   }
+  },
+  {
+   "ts": "2026-12-27T03:00:01.512Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.79,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.89
+   },
+   "r": {
+    "numeros-rojos": 46.14,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.68
+   }
+  },
+  {
+   "ts": "2026-12-27T04:00:01.248Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.79,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.89
+   },
+   "r": {
+    "numeros-rojos": 46.14,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.68
+   }
+  },
+  {
+   "ts": "2026-12-27T05:00:01.765Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.82,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 46.14,
+    "linea-punteada": 100,
+    "entender-chile": 0.03,
+    "bolita-lab": 32.13
+   }
+  },
+  {
+   "ts": "2026-12-27T06:30:01.792Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.82,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 46.14,
+    "linea-punteada": 94.67,
+    "entender-chile": 0.03,
+    "bolita-lab": 32.13
+   }
+  },
+  {
+   "ts": "2026-12-27T07:30:01.669Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.82,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 45.07,
+    "linea-punteada": 96.67,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.06
+   }
+  },
+  {
+   "ts": "2026-12-27T11:30:01.706Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.82,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 45.07,
+    "linea-punteada": 96.67,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.06
+   }
+  },
+  {
+   "ts": "2026-12-27T12:30:02.050Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.82,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 45.07,
+    "linea-punteada": 96.67,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.06
+   }
+  },
+  {
+   "ts": "2026-12-27T13:30:01.427Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.82,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 44.41,
+    "linea-punteada": 94.67,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.06
+   }
+  },
+  {
+   "ts": "2026-12-27T14:37:19.144Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.82,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 44.41,
+    "linea-punteada": 94,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.06
+   }
+  },
+  {
+   "ts": "2026-12-27T15:30:01.797Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.83,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 44.41,
+    "linea-punteada": 93.33,
+    "entender-chile": 0.03,
+    "bolita-lab": 32.7
+   }
+  },
+  {
+   "ts": "2026-12-27T16:30:01.408Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.86,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 47.17,
+    "linea-punteada": 84.21,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.12
+   }
+  },
+  {
+   "ts": "2026-12-27T17:30:01.982Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.86,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 43.23,
+    "linea-punteada": 84.21,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.55
+   }
+  },
+  {
+   "ts": "2026-12-27T18:30:01.423Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.89,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 43.23,
+    "linea-punteada": 84.88,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.55
+   }
+  },
+  {
+   "ts": "2026-12-27T19:46:29.736Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.89,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.9
+   },
+   "r": {
+    "numeros-rojos": 42.56,
+    "linea-punteada": 84.88,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.55
+   }
+  },
+  {
+   "ts": "2026-12-27T23:53:36.866Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.93,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.93
+   },
+   "r": {
+    "numeros-rojos": 42.56,
+    "linea-punteada": 84.88,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.89
+   }
+  },
+  {
+   "ts": "2026-12-28T02:00:02.037Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.89,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.96
+   },
+   "r": {
+    "numeros-rojos": 41.89,
+    "linea-punteada": 83.55,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.89
+   }
+  },
+  {
+   "ts": "2026-12-28T03:00:01.843Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.89,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.96
+   },
+   "r": {
+    "numeros-rojos": 41.23,
+    "linea-punteada": 82.88,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.89
+   }
+  },
+  {
+   "ts": "2026-12-28T04:00:02.066Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.9,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.96
+   },
+   "r": {
+    "numeros-rojos": 41.35,
+    "linea-punteada": 77.17,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.89
+   }
+  },
+  {
+   "ts": "2026-12-28T05:00:01.681Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.9,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.96
+   },
+   "r": {
+    "numeros-rojos": 41.35,
+    "linea-punteada": 76.5,
+    "entender-chile": 0.02,
+    "bolita-lab": 30.89
+   }
+  },
+  {
+   "ts": "2026-12-28T06:31:47.937Z",
+   "p": {
+    "numeros-rojos": 38.23,
+    "linea-punteada": 9.9,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.96
+   },
+   "r": {
+    "numeros-rojos": 40.4,
+    "linea-punteada": 75.83,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.11
+   }
+  },
+  {
+   "ts": "2026-12-28T17:48:55.338Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 9.97,
+    "entender-chile": 5.61,
+    "bolita-lab": 3.96
+   },
+   "r": {
+    "numeros-rojos": 39.98,
+    "linea-punteada": 72.12,
+    "entender-chile": 0.03,
+    "bolita-lab": 30.86
+   }
+  },
+  {
+   "ts": "2026-12-29T01:54:03.323Z",
+   "p": {
+    "numeros-rojos": 38.2,
+    "linea-punteada": 10.11,
+    "entender-chile": 5.61,
+    "bolita-lab": 4
+   },
+   "r": {
+    "numeros-rojos": 38.64,
+    "linea-punteada": 74.78,
+    "entender-chile": 0.03,
+    "bolita-lab": 33.12
+   }
+  },
+  {
+   "ts": "2026-12-29T09:35:29.297Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.11,
+    "entender-chile": 5.61,
+    "bolita-lab": 4
+   },
+   "r": {
+    "numeros-rojos": 38.41,
+    "linea-punteada": 73.11,
+    "entender-chile": 0.03,
+    "bolita-lab": 31.64
+   }
+  },
+  {
+   "ts": "2026-12-29T16:00:01.888Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.15,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.06
+   },
+   "r": {
+    "numeros-rojos": 38.41,
+    "linea-punteada": 74.81,
+    "entender-chile": 0.03,
+    "bolita-lab": 32.41
+   }
+  },
+  {
+   "ts": "2026-12-29T17:00:01.257Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.19,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.06
+   },
+   "r": {
+    "numeros-rojos": 35.38,
+    "linea-punteada": 72.29,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.72
+   }
+  },
+  {
+   "ts": "2026-12-29T18:00:10.655Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.19,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.06
+   },
+   "r": {
+    "numeros-rojos": 35.65,
+    "linea-punteada": 72.29,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.72
+   }
+  },
+  {
+   "ts": "2026-12-29T22:30:01.781Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.19,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.09
+   },
+   "r": {
+    "numeros-rojos": 35.65,
+    "linea-punteada": 71.62,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.72
+   }
+  },
+  {
+   "ts": "2026-12-29T23:38:14.529Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.26,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.09
+   },
+   "r": {
+    "numeros-rojos": 35.65,
+    "linea-punteada": 72.96,
+    "entender-chile": 0.03,
+    "bolita-lab": 29.72
+   }
+  },
+  {
+   "ts": "2026-12-30T04:30:01.486Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.36,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.09
+   },
+   "r": {
+    "numeros-rojos": 35.12,
+    "linea-punteada": 71.89,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.88
+   }
+  },
+  {
+   "ts": "2026-12-30T05:30:01.339Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.36,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.09
+   },
+   "r": {
+    "numeros-rojos": 34.81,
+    "linea-punteada": 71.89,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.74
+   }
+  },
+  {
+   "ts": "2026-12-30T06:25:45.305Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.33,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.09
+   },
+   "r": {
+    "numeros-rojos": 34.68,
+    "linea-punteada": 71.22,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.74
+   }
+  },
+  {
+   "ts": "2026-12-30T15:09:36.528Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.46,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.09
+   },
+   "r": {
+    "numeros-rojos": 34.81,
+    "linea-punteada": 73.22,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.74
+   }
+  },
+  {
+   "ts": "2026-12-30T21:23:48.807Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.51,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.12
+   },
+   "r": {
+    "numeros-rojos": 34.68,
+    "linea-punteada": 73.05,
+    "entender-chile": 0.04,
+    "bolita-lab": 29.26
+   }
+  },
+  {
+   "ts": "2026-12-31T02:42:07.088Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.51,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.12
+   },
+   "r": {
+    "numeros-rojos": 34.68,
+    "linea-punteada": 72.39,
+    "entender-chile": 0.03,
+    "bolita-lab": 27.68
+   }
+  },
+  {
+   "ts": "2026-12-31T03:00:02.017Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.51,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.15
+   },
+   "r": {
+    "numeros-rojos": 34.68,
+    "linea-punteada": 71.72,
+    "entender-chile": 0.03,
+    "bolita-lab": 27.68
+   }
+  },
+  {
+   "ts": "2026-12-31T04:00:01.614Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.51,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.15
+   },
+   "r": {
+    "numeros-rojos": 34.68,
+    "linea-punteada": 71.72,
+    "entender-chile": 0.03,
+    "bolita-lab": 27.68
+   }
+  },
+  {
+   "ts": "2026-12-31T05:00:01.377Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.51,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.15
+   },
+   "r": {
+    "numeros-rojos": 34.68,
+    "linea-punteada": 71.72,
+    "entender-chile": 0.03,
+    "bolita-lab": 27.71
+   }
+  },
+  {
+   "ts": "2026-12-31T06:00:01.726Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.51,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.11
+   },
+   "r": {
+    "numeros-rojos": 34.68,
+    "linea-punteada": 71.72,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.94
+   }
+  },
+  {
+   "ts": "2026-12-31T07:00:01.101Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.52,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.11
+   },
+   "r": {
+    "numeros-rojos": 34.74,
+    "linea-punteada": 73.35,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.94
+   }
+  },
+  {
+   "ts": "2026-12-31T08:00:01.687Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.52,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.11
+   },
+   "r": {
+    "numeros-rojos": 34.74,
+    "linea-punteada": 73.35,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.94
+   }
+  },
+  {
+   "ts": "2026-12-31T10:54:23.409Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.52,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.11
+   },
+   "r": {
+    "numeros-rojos": 33.78,
+    "linea-punteada": 71.78,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.94
+   }
+  },
+  {
+   "ts": "2026-12-31T11:16:37.494Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 15.71,
+    "entender-chile": 5.61,
+    "bolita-lab": 5.47
+   },
+   "r": {
+    "numeros-rojos": 33.78,
+    "linea-punteada": 71.78,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.94
+   }
+  },
+  {
+   "ts": "2026-12-31T12:00:01.853Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.52,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.11
+   },
+   "r": {
+    "numeros-rojos": 33.78,
+    "linea-punteada": 71.78,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.94
+   }
+  },
+  {
+   "ts": "2026-12-31T13:00:01.362Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.52,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.11
+   },
+   "r": {
+    "numeros-rojos": 33.78,
+    "linea-punteada": 71.78,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.94
+   }
+  },
+  {
+   "ts": "2026-12-31T15:00:01.340Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.52,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.11
+   },
+   "r": {
+    "numeros-rojos": 33.78,
+    "linea-punteada": 71.78,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.94
+   }
+  },
+  {
+   "ts": "2026-12-31T16:00:01.989Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.52,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.12
+   },
+   "r": {
+    "numeros-rojos": 33.78,
+    "linea-punteada": 71.67,
+    "entender-chile": 0.04,
+    "bolita-lab": 25.45
+   }
+  },
+  {
+   "ts": "2026-12-31T18:45:27.224Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.12
+   },
+   "r": {
+    "numeros-rojos": 30.4,
+    "linea-punteada": 70.34,
+    "entender-chile": 0.04,
+    "bolita-lab": 25.45
+   }
+  },
+  {
+   "ts": "2026-12-31T22:00:01.838Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.55,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 29.07,
+    "linea-punteada": 70.34,
+    "entender-chile": 0.04,
+    "bolita-lab": 25.45
+   }
+  },
+  {
+   "ts": "2026-12-31T23:30:01.665Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.59,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 29.07,
+    "linea-punteada": 71,
+    "entender-chile": 0.04,
+    "bolita-lab": 25.45
+   }
+  },
+  {
+   "ts": "2027-01-01T00:34:55.788Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.59,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 28.4,
+    "linea-punteada": 71,
+    "entender-chile": 0.04,
+    "bolita-lab": 25.45
+   }
+  },
+  {
+   "ts": "2027-01-01T01:30:01.858Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.62,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 28.4,
+    "linea-punteada": 71.67,
+    "entender-chile": 0.04,
+    "bolita-lab": 25.45
+   }
+  },
+  {
+   "ts": "2027-01-01T02:30:02.012Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.62,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 28.4,
+    "linea-punteada": 71.67,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.79
+   }
+  },
+  {
+   "ts": "2027-01-01T03:30:01.720Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.62,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.72,
+    "linea-punteada": 71.67,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.63
+   }
+  },
+  {
+   "ts": "2027-01-01T04:30:01.883Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.62,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 28.4,
+    "linea-punteada": 69.62,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.79
+   }
+  },
+  {
+   "ts": "2027-01-01T05:30:01.248Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.72,
+    "linea-punteada": 71.14,
+    "entender-chile": 0.03,
+    "bolita-lab": 24.63
+   }
+  },
+  {
+   "ts": "2027-01-01T06:30:01.330Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.08,
+    "linea-punteada": 70.48,
+    "entender-chile": 0.03,
+    "bolita-lab": 24.77
+   }
+  },
+  {
+   "ts": "2027-01-01T07:30:01.755Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.08,
+    "linea-punteada": 70.48,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.77
+   }
+  },
+  {
+   "ts": "2027-01-01T08:30:01.178Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.08,
+    "linea-punteada": 70.48,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.77
+   }
+  },
+  {
+   "ts": "2027-01-01T10:30:01.794Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.08,
+    "linea-punteada": 70.48,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.77
+   }
+  },
+  {
+   "ts": "2027-01-01T11:30:01.517Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.08,
+    "linea-punteada": 70.48,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.77
+   }
+  },
+  {
+   "ts": "2027-01-01T12:30:01.572Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.63,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.08,
+    "linea-punteada": 70.48,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.77
+   }
+  },
+  {
+   "ts": "2027-01-01T13:30:02.029Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.66,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.08,
+    "linea-punteada": 71.14,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.77
+   }
+  },
+  {
+   "ts": "2027-01-01T14:30:01.398Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.66,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.08,
+    "linea-punteada": 71.14,
+    "entender-chile": 0.04,
+    "bolita-lab": 24.77
+   }
+  },
+  {
+   "ts": "2027-01-01T15:30:01.539Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.67,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 27.08,
+    "linea-punteada": 72.3,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.43
+   }
+  },
+  {
+   "ts": "2027-01-01T16:30:01.467Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.7,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.18
+   },
+   "r": {
+    "numeros-rojos": 30.44,
+    "linea-punteada": 72.97,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.43
+   }
+  },
+  {
+   "ts": "2027-01-01T17:30:01.554Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.73,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.21
+   },
+   "r": {
+    "numeros-rojos": 26.95,
+    "linea-punteada": 72.26,
+    "entender-chile": 0.04,
+    "bolita-lab": 26.47
+   }
+  },
+  {
+   "ts": "2027-01-01T18:30:01.069Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.77,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.25
+   },
+   "r": {
+    "numeros-rojos": 26.95,
+    "linea-punteada": 72.92,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.13
+   }
+  },
+  {
+   "ts": "2027-01-01T19:30:01.203Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.77,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.25
+   },
+   "r": {
+    "numeros-rojos": 26.95,
+    "linea-punteada": 72.92,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.13
+   }
+  },
+  {
+   "ts": "2027-01-01T20:30:01.426Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 10.77,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.62,
+    "linea-punteada": 72.92,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.8
+   }
+  },
+  {
+   "ts": "2027-01-01T21:30:01.406Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 10.77,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.62,
+    "linea-punteada": 72.92,
+    "entender-chile": 0.04,
+    "bolita-lab": 29.39
+   }
+  },
+  {
+   "ts": "2027-01-01T22:30:01.835Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 10.77,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.62,
+    "linea-punteada": 72.92,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.8
+   }
+  },
+  {
+   "ts": "2027-01-01T23:37:05.903Z",
+   "p": {
+    "numeros-rojos": 38.27,
+    "linea-punteada": 10.77,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 26.95,
+    "linea-punteada": 72.26,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.8
+   }
+  },
+  {
+   "ts": "2027-01-02T00:30:01.452Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 10.83,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.62,
+    "linea-punteada": 72.92,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.8
+   }
+  },
+  {
+   "ts": "2027-01-02T01:30:01.411Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 10.9,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.62,
+    "linea-punteada": 74.26,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.8
+   }
+  },
+  {
+   "ts": "2027-01-02T02:30:02.060Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 10.97,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.62,
+    "linea-punteada": 75.59,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.8
+   }
+  },
+  {
+   "ts": "2027-01-02T03:30:01.446Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 11,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.62,
+    "linea-punteada": 76.26,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.8
+   }
+  },
+  {
+   "ts": "2027-01-02T04:30:01.969Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 11,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.38,
+    "linea-punteada": 76.26,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.8
+   }
+  },
+  {
+   "ts": "2027-01-02T05:30:01.346Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 11.05,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.38,
+    "linea-punteada": 77.79,
+    "entender-chile": 0.03,
+    "bolita-lab": 27.8
+   }
+  },
+  {
+   "ts": "2027-01-02T06:30:01.898Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 11.05,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.38,
+    "linea-punteada": 77.79,
+    "entender-chile": 0.03,
+    "bolita-lab": 27.76
+   }
+  },
+  {
+   "ts": "2027-01-02T07:30:01.888Z",
+   "p": {
+    "numeros-rojos": 38.31,
+    "linea-punteada": 11.05,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 27.52,
+    "linea-punteada": 77.79,
+    "entender-chile": 0.04,
+    "bolita-lab": 27.76
+   }
+  },
+  {
+   "ts": "2027-01-02T08:30:01.975Z",
+   "p": {
+    "numeros-rojos": 38.37,
+    "linea-punteada": 11.05,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 28.85,
+    "linea-punteada": 77.79,
+    "entender-chile": 0.04,
+    "bolita-lab": 28.4
+   }
+  },
+  {
+   "ts": "2027-01-02T09:30:01.527Z",
+   "p": {
+    "numeros-rojos": 38.37,
+    "linea-punteada": 11.05,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 28.85,
+    "linea-punteada": 77.79,
+    "entender-chile": 0.04,
+    "bolita-lab": 28.4
+   }
+  },
+  {
+   "ts": "2027-01-02T10:30:01.679Z",
+   "p": {
+    "numeros-rojos": 38.37,
+    "linea-punteada": 11.08,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 28.85,
+    "linea-punteada": 78.45,
+    "entender-chile": 0.04,
+    "bolita-lab": 28.4
+   }
+  },
+  {
+   "ts": "2027-01-02T11:30:01.112Z",
+   "p": {
+    "numeros-rojos": 38.37,
+    "linea-punteada": 11.08,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 28.85,
+    "linea-punteada": 78.45,
+    "entender-chile": 0.04,
+    "bolita-lab": 28.4
+   }
+  },
+  {
+   "ts": "2027-01-02T12:30:01.893Z",
+   "p": {
+    "numeros-rojos": 38.37,
+    "linea-punteada": 11.08,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 28.85,
+    "linea-punteada": 78.45,
+    "entender-chile": 0.04,
+    "bolita-lab": 28.4
+   }
+  },
+  {
+   "ts": "2027-01-02T13:46:54.415Z",
+   "p": {
+    "numeros-rojos": 38.37,
+    "linea-punteada": 11.08,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 28.85,
+    "linea-punteada": 78.45,
+    "entender-chile": 0.04,
+    "bolita-lab": 28.4
+   }
+  },
+  {
+   "ts": "2027-01-02T14:30:01.868Z",
+   "p": {
+    "numeros-rojos": 38.37,
+    "linea-punteada": 11.11,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 28.85,
+    "linea-punteada": 79.12,
+    "entender-chile": 0.04,
+    "bolita-lab": 28.4
+   }
+  },
+  {
+   "ts": "2027-01-02T15:30:01.836Z",
+   "p": {
+    "numeros-rojos": 38.37,
+    "linea-punteada": 11.15,
+    "entender-chile": 5.61,
+    "bolita-lab": 4.31
+   },
+   "r": {
+    "numeros-rojos": 28.85,
+    "linea-punteada": 79.79,
+    "entender-chile": 0.04,
+    "bolita-lab": 29.98
+   }
+  }
+ ]
+}
